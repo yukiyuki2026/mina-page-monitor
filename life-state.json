@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -3322,10 +3322,79 @@
     },
     "AES8001WS": {
       "productId": "AES8001WS",
-      "productName": "symphony dog wear",
+      "productName": "symphonydog wear",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {},
+      "variations": {
+        "1": {
+          "label": "1",
+          "available": true
+        },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "4": {
+          "label": "4",
+          "available": true
+        },
+        "5": {
+          "label": "5",
+          "available": true
+        },
+        "6": {
+          "label": "6",
+          "available": true
+        },
+        "7": {
+          "label": "7",
+          "available": true
+        },
+        "8": {
+          "label": "8",
+          "available": true
+        },
+        "9": {
+          "label": "9",
+          "available": true
+        },
+        "10": {
+          "label": "10",
+          "available": true
+        },
+        "0x / blue mix xxs xs s / xxs": {
+          "label": "0X / blue mix XXS XS S / XXS",
+          "available": true
+        },
+        "blue mix xxs xs s / xs": {
+          "label": "blue mix XXS XS S / XS",
+          "available": true
+        },
+        "blue mix xxs xs s / s": {
+          "label": "blue mix XXS XS S / S",
+          "available": true
+        },
+        "0x / pink mix xxs xs s / xxs": {
+          "label": "0X / pink mix XXS XS S / XXS",
+          "available": true
+        },
+        "pink mix xxs xs s / xs": {
+          "label": "pink mix XXS XS S / XS",
+          "available": true
+        },
+        "pink mix xxs xs s / s": {
+          "label": "pink mix XXS XS S / S",
+          "available": true
+        },
+        "選択肢17": {
+          "label": "選択肢17",
+          "available": false
+        }
+      },
       "variationsInitialized": true
     },
     "AES8003WS": {
