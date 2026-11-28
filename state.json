@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -2436,10 +2436,26 @@
     },
     "FC0453": {
       "productId": "FC0453",
-      "productName": "flower nest ファブリック",
+      "productName": "flower nestファブリック",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "colors": {},
+      "colors": {
+        "khaki|141": {
+          "color": "khaki",
+          "width": "141",
+          "available": false
+        },
+        "black|141": {
+          "color": "black",
+          "width": "141",
+          "available": true
+        },
+        "dark navy|141": {
+          "color": "dark navy",
+          "width": "141",
+          "available": true
+        }
+      },
       "colorsInitialized": true
     },
     "FC0425": {
