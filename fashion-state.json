@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -1479,10 +1479,6 @@
         "navy / 36 / 38": {
           "label": "navy / 36 / 38",
           "available": false
-        },
-        "32 / 40 / navy": {
-          "label": "32 / 40 / navy",
-          "available": true
         },
         "50 / 36 / brown": {
           "label": "50 / 36 / brown",
@@ -5191,7 +5187,7 @@
     "DN4651": {
       "productId": "DN4651",
       "productName": "fêteロールアップデニム",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
