@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -441,7 +441,7 @@
         "pink|147": {
           "color": "pink",
           "width": "147",
-          "available": true
+          "available": false
         },
         "brown|147": {
           "color": "brown",
