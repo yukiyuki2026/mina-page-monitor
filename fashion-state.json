@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -5216,7 +5216,7 @@
     "DN4652": {
       "productId": "DN4652",
       "productName": "fêteバルーンワイドデニム",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -5234,14 +5234,6 @@
         "black / 32 / 34": {
           "label": "black / 32 / 34",
           "available": false
-        },
-        "98 / 36 / black": {
-          "label": "98 / 36 / black",
-          "available": true
-        },
-        "98 / 38 / black": {
-          "label": "98 / 38 / black",
-          "available": true
         },
         "選択肢17": {
           "label": "選択肢17",
