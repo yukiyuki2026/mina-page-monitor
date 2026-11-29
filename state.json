@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -1694,13 +1694,13 @@
     "FC0510": {
       "productId": "FC0510",
       "productName": "pepper + light berryファブリック",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "colors": {
         "blue|112": {
           "color": "blue",
           "width": "112",
-          "available": false
+          "available": true
         },
         "pink|112": {
           "color": "pink",
@@ -2121,7 +2121,7 @@
     "FC0458": {
       "productId": "FC0458",
       "productName": "home circleファブリック",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "colors": {
         "navy|150": {
@@ -2132,7 +2132,7 @@
         "brown|150": {
           "color": "brown",
           "width": "150",
-          "available": false
+          "available": true
         },
         "gray|150": {
           "color": "gray",
