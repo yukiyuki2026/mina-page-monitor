@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -875,9 +875,9 @@
           "label": "7",
           "available": true
         },
-        "5 / 0 / pink beige": {
-          "label": "5 / 0 / pink beige",
-          "available": true
+        "pink beige / free": {
+          "label": "pink beige / FREE",
+          "available": false
         },
         "32 / 0 / navy": {
           "label": "32 / 0 / navy",
