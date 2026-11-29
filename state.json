@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 20,
+  "detailCursor": 30,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -420,7 +420,7 @@
     "FC0599EUMD": {
       "productId": "FC0599EUMD",
       "productName": "rosyファブリック",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "11月29日（日）正午頃、Online Storeへの再入荷を予定しております。",
       "colors": {
         "white|147": {
