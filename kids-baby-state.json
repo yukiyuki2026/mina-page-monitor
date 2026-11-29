@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -199,16 +199,16 @@
     "AEA7458PS": {
       "productId": "AEA7458PS",
       "productName": "forest tileparents bag",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "gray / free": {
-          "label": "gray / FREE",
-          "available": false
+        "60 / 0 / gray": {
+          "label": "60 / 0 / gray",
+          "available": true
         },
         "black / free": {
           "label": "black / FREE",
