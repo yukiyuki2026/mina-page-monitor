@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 50,
+  "detailCursor": 60,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -2052,9 +2052,9 @@
           "label": "0 / white / FREE",
           "available": true
         },
-        "6 / 0 / beige": {
-          "label": "6 / 0 / beige",
-          "available": true
+        "beige / free": {
+          "label": "beige / FREE",
+          "available": false
         },
         "選択肢4": {
           "label": "選択肢4",
