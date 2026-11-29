@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 30,
+  "detailCursor": 40,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -1700,7 +1700,7 @@
         },
         "yellow mix xs s l / s": {
           "label": "yellow mix XS S L / S",
-          "available": true
+          "available": false
         },
         "yellow mix xs s l / l": {
           "label": "yellow mix XS S L / L",
