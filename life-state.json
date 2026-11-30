@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -924,7 +924,7 @@
         },
         "blue mix free / free": {
           "label": "blue mix FREE / FREE",
-          "available": true
+          "available": false
         },
         "pink mix free / free": {
           "label": "pink mix FREE / FREE",
