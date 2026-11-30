@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 30,
+  "detailCursor": 40,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -1636,10 +1636,21 @@
     },
     "FC0528DMGW": {
       "productId": "FC0528DMGW",
-      "productName": "life puzzle ファブリック",
+      "productName": "life puzzleファブリック",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "colors": {},
+      "colors": {
+        "blue|151": {
+          "color": "blue",
+          "width": "151",
+          "available": true
+        },
+        "black|151": {
+          "color": "black",
+          "width": "151",
+          "available": false
+        }
+      },
       "colorsInitialized": true
     },
     "FC0525": {
