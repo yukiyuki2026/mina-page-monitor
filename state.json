@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -933,7 +933,23 @@
       "productName": "tambourineファブリック",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "colors": {},
+      "colors": {
+        "bordeaux|154": {
+          "color": "bordeaux",
+          "width": "154",
+          "available": false
+        },
+        "brown|154": {
+          "color": "brown",
+          "width": "154",
+          "available": false
+        },
+        "light gray|154": {
+          "color": "light gray",
+          "width": "154",
+          "available": true
+        }
+      },
       "colorsInitialized": true
     },
     "FC0569NBGW": {
