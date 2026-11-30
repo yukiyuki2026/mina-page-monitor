@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -106,16 +106,12 @@
           "label": "7",
           "available": true
         },
-        "8": {
-          "label": "8",
-          "available": true
-        },
         "other free / free": {
           "label": "other FREE / FREE",
           "available": true
         },
-        "選択肢10": {
-          "label": "選択肢10",
+        "選択肢9": {
+          "label": "選択肢9",
           "available": false
         }
       },
@@ -538,7 +534,7 @@
         },
         "run run run blue free / free": {
           "label": "run run run blue FREE / FREE",
-          "available": true
+          "available": false
         },
         "musica pink beige free / free": {
           "label": "musica pink beige FREE / FREE",
