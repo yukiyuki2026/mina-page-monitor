@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 30,
+  "detailCursor": 40,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -2892,91 +2892,10 @@
     },
     "AEA4681_63S": {
       "productId": "AEA4681_63S",
-      "productName": "harborクロップドパンツ",
+      "productName": "harbor クロップドパンツ",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {
-        "1": {
-          "label": "1",
-          "available": true
-        },
-        "2": {
-          "label": "2",
-          "available": true
-        },
-        "3": {
-          "label": "3",
-          "available": true
-        },
-        "0 / 2 / white": {
-          "label": "0 / 2 / white",
-          "available": true
-        },
-        "0 / 3 / white": {
-          "label": "0 / 3 / white",
-          "available": true
-        },
-        "0 / 4 / white": {
-          "label": "0 / 4 / white",
-          "available": true
-        },
-        "6 / 2 / beige": {
-          "label": "6 / 2 / beige",
-          "available": true
-        },
-        "6 / 3 / beige": {
-          "label": "6 / 3 / beige",
-          "available": true
-        },
-        "6 / 4 / beige": {
-          "label": "6 / 4 / beige",
-          "available": true
-        },
-        "22 / 2 / moss green": {
-          "label": "22 / 2 / moss green",
-          "available": true
-        },
-        "22 / 3 / moss green": {
-          "label": "22 / 3 / moss green",
-          "available": true
-        },
-        "22 / 4 / moss green": {
-          "label": "22 / 4 / moss green",
-          "available": true
-        },
-        "khaki / s / m": {
-          "label": "khaki / S / M",
-          "available": false
-        },
-        "32 / 2 / navy": {
-          "label": "32 / 2 / navy",
-          "available": true
-        },
-        "32 / 3 / navy": {
-          "label": "32 / 3 / navy",
-          "available": true
-        },
-        "32 / 4 / navy": {
-          "label": "32 / 4 / navy",
-          "available": true
-        },
-        "black / s / m": {
-          "label": "black / S / M",
-          "available": false
-        },
-        "98 / 3 / black": {
-          "label": "98 / 3 / black",
-          "available": true
-        },
-        "98 / 4 / black": {
-          "label": "98 / 4 / black",
-          "available": true
-        },
-        "選択肢22": {
-          "label": "選択肢22",
-          "available": false
-        }
-      },
+      "variations": {},
       "variationsInitialized": true
     },
     "AEA2452": {
