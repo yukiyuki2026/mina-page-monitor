@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -1450,6 +1450,10 @@
         },
         "20 / 40 / green": {
           "label": "20 / 40 / green",
+          "available": true
+        },
+        "32 / 36 / navy": {
+          "label": "32 / 36 / navy",
           "available": true
         },
         "navy / 36 / 38": {
