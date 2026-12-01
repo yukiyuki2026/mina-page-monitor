@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -2585,7 +2585,7 @@
     "TL1009_10": {
       "productId": "TL1009_10",
       "productName": "hana haneタオル",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -2602,7 +2602,7 @@
         },
         "brown s m / s": {
           "label": "brown S M / S",
-          "available": true
+          "available": false
         },
         "brown s m / m": {
           "label": "brown S M / M",
