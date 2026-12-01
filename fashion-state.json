@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -1615,9 +1615,9 @@
           "label": "32 / 83 / navy",
           "available": true
         },
-        "32 / 8a / navy": {
-          "label": "32 / 8A / navy",
-          "available": true
+        "navy / 36-38 / 40-42": {
+          "label": "navy / 36-38 / 40-42",
+          "available": false
         },
         "選択肢7": {
           "label": "選択肢7",
