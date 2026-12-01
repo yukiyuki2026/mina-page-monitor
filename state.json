@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -33,21 +33,10 @@
     },
     "FC0609GYRS": {
       "productId": "FC0609GYRS",
-      "productName": "sleeping rose ＋ tambourine キルト有りファブリック",
+      "productName": "sleeping rose ＋ tambourine キルト有り ファブリック",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "colors": {
-        "yellow|110.5": {
-          "color": "yellow",
-          "width": "110.5",
-          "available": false
-        },
-        "gray|110.5": {
-          "color": "gray",
-          "width": "110.5",
-          "available": false
-        }
-      },
+      "colors": {},
       "colorsInitialized": true
     },
     "FC0608YWST": {
