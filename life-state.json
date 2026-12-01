@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 30,
+  "detailCursor": 40,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -1904,7 +1904,7 @@
         },
         "blue green xs s l / l": {
           "label": "blue green XS S L / L",
-          "available": true
+          "available": false
         },
         "scarlet xs s l / xs": {
           "label": "scarlet XS S L / XS",
