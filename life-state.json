@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 30,
+  "detailCursor": 40,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -1823,7 +1823,7 @@
         },
         "red s l / l": {
           "label": "red S L / L",
-          "available": true
+          "available": false
         },
         "gray s l / s": {
           "label": "gray S L / S",
