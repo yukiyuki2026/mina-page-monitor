@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -2130,7 +2130,7 @@
         },
         "orange s l / l": {
           "label": "orange S L / L",
-          "available": true
+          "available": false
         },
         "green s l / s": {
           "label": "green S L / S",
@@ -2589,7 +2589,7 @@
     "TL1009_10": {
       "productId": "TL1009_10",
       "productName": "hana haneタオル",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -3173,7 +3173,7 @@
     "EV1596A": {
       "productId": "EV1596A",
       "productName": "KESÄKUKKAマルチクロス＜LAPUAN KANKURIT＞",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -3194,7 +3194,7 @@
         },
         "blue s / s": {
           "label": "blue S / S",
-          "available": false
+          "available": true
         },
         "選択肢6": {
           "label": "選択肢6",
