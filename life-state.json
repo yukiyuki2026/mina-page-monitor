@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -82,16 +82,12 @@
           "label": "1",
           "available": true
         },
-        "2": {
-          "label": "2",
-          "available": true
-        },
         "other free / free": {
           "label": "other FREE / FREE",
           "available": true
         },
-        "選択肢4": {
-          "label": "選択肢4",
+        "選択肢3": {
+          "label": "選択肢3",
           "available": false
         }
       },
@@ -170,7 +166,7 @@
         },
         "swing yellow free / free": {
           "label": "swing yellow FREE / FREE",
-          "available": false
+          "available": true
         },
         "imagine blue free / free": {
           "label": "imagine blue FREE / FREE",
@@ -186,7 +182,7 @@
         },
         "one day white free / free": {
           "label": "one day white FREE / FREE",
-          "available": false
+          "available": true
         },
         "carnival dark navy free / free": {
           "label": "carnival dark navy FREE / FREE",
