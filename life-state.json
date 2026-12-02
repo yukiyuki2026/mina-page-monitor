@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -2564,16 +2564,20 @@
     "TL1007_08": {
       "productId": "TL1007_08",
       "productName": "soda waterタオル",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
+        "2": {
+          "label": "2",
+          "available": true
+        },
         "white s m / s": {
           "label": "white S M / S",
-          "available": false
+          "available": true
         },
         "white s m / m": {
           "label": "white S M / M",
@@ -2581,14 +2585,14 @@
         },
         "gray s m / s": {
           "label": "gray S M / S",
-          "available": false
+          "available": true
         },
         "gray s m / m": {
           "label": "gray S M / M",
           "available": false
         },
-        "選択肢6": {
-          "label": "選択肢6",
+        "選択肢7": {
+          "label": "選択肢7",
           "available": false
         }
       },
@@ -4120,23 +4124,39 @@
     "MG0034_59": {
       "productId": "MG0034_59",
       "productName": "thermo mugUmbrella Bottle",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "4": {
+          "label": "4",
+          "available": true
+        },
+        "5": {
+          "label": "5",
+          "available": true
+        },
         "tambourine white free / free": {
           "label": "tambourine white FREE / FREE",
-          "available": false
+          "available": true
         },
         "tambourine navy free / free": {
           "label": "tambourine navy FREE / FREE",
           "available": false
         },
-        "選択肢4": {
-          "label": "選択肢4",
+        "選択肢8": {
+          "label": "選択肢8",
           "available": false
         }
       },
@@ -5069,7 +5089,7 @@
     "TL7756A_7A": {
       "productId": "TL7756A_7A",
       "productName": "run run runタオル",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
