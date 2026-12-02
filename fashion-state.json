@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -5405,6 +5405,14 @@
         }
       },
       "variationsInitialized": true
+    },
+    "AEA9547": {
+      "productId": "AEA9547",
+      "productName": "tambourinetoast bag",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
     }
   }
 }
