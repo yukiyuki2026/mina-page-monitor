@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -315,7 +315,7 @@
         },
         "light berry red s l / s": {
           "label": "light berry red S L / S",
-          "available": true
+          "available": false
         },
         "light berry red s l / l": {
           "label": "light berry red S L / L",
