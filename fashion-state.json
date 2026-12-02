@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -720,9 +720,9 @@
           "label": "3",
           "available": true
         },
-        "black / 36 / 38": {
-          "label": "black / 36 / 38",
-          "available": false
+        "98 / 36 / black": {
+          "label": "98 / 36 / black",
+          "available": true
         },
         "98 / 38 / black": {
           "label": "98 / 38 / black",
@@ -3328,23 +3328,39 @@
     "AEA7902": {
       "productId": "AEA7902",
       "productName": "kääriäストール2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "white / free": {
-          "label": "white / FREE",
-          "available": false
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "4": {
+          "label": "4",
+          "available": true
+        },
+        "5": {
+          "label": "5",
+          "available": true
+        },
+        "0 / white / free": {
+          "label": "0 / white / FREE",
+          "available": true
         },
         "beige / free": {
           "label": "beige / FREE",
           "available": false
         },
-        "選択肢4": {
-          "label": "選択肢4",
+        "選択肢8": {
+          "label": "選択肢8",
           "available": false
         }
       },
