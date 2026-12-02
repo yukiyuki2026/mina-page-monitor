@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -5233,9 +5233,9 @@
           "label": "6 / 12 / beige",
           "available": true
         },
-        "beige / 100 / 120": {
-          "label": "beige / 100 / 120",
-          "available": false
+        "6 / 16 / beige": {
+          "label": "6 / 16 / beige",
+          "available": true
         },
         "60 / 10 / gray": {
           "label": "60 / 10 / gray",
