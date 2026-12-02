@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 50,
+  "detailCursor": 60,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -5382,6 +5382,14 @@
         }
       },
       "variationsInitialized": true
+    },
+    "RG0026": {
+      "productId": "RG0026",
+      "productName": "「ma」 roundラグ",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
     }
   }
 }
