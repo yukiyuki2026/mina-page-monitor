@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -3302,10 +3302,6 @@
         "beige / m / l": {
           "label": "beige / M / L",
           "available": false
-        },
-        "65 / 3 / charcoal": {
-          "label": "65 / 3 / charcoal",
-          "available": true
         },
         "charcoal / m / l": {
           "label": "charcoal / M / L",
