@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -2748,10 +2748,35 @@
     },
     "AES7798": {
       "productId": "AES7798",
-      "productName": "light mist マルチクロス",
+      "productName": "light mistマルチクロス2026 s/s",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {},
+      "variations": {
+        "1": {
+          "label": "1",
+          "available": true
+        },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "blue free / free": {
+          "label": "blue FREE / FREE",
+          "available": true
+        },
+        "light pink free / free": {
+          "label": "light pink FREE / FREE",
+          "available": false
+        },
+        "選択肢6": {
+          "label": "選択肢6",
+          "available": false
+        }
+      },
       "variationsInitialized": true
     },
     "ZR0040": {
