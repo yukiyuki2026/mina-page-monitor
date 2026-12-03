@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -4145,7 +4145,7 @@
         },
         "tambourine navy free / free": {
           "label": "tambourine navy FREE / FREE",
-          "available": false
+          "available": true
         },
         "選択肢8": {
           "label": "選択肢8",
