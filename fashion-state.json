@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -3748,7 +3748,7 @@
     "AEA3246": {
       "productId": "AEA3246",
       "productName": "iloパフスリーブドレス2026-27 a/w HERITAGE",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
