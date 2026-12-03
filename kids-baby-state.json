@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -3292,7 +3292,7 @@
     "AES7322P": {
       "productId": "AES7322P",
       "productName": "candy flowercherish bag2026 s/s",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
