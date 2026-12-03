@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 30,
+  "detailCursor": 40,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -1655,21 +1655,10 @@
     },
     "FC0525": {
       "productId": "FC0525",
-      "productName": "faint shadowファブリック",
+      "productName": "faint shadow ファブリック",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "colors": {
-        "white|115": {
-          "color": "white",
-          "width": "115",
-          "available": true
-        },
-        "pink beige|115": {
-          "color": "pink beige",
-          "width": "115",
-          "available": true
-        }
-      },
+      "colors": {},
       "colorsInitialized": true
     },
     "FC0524": {
@@ -1712,26 +1701,10 @@
     },
     "FC0521": {
       "productId": "FC0521",
-      "productName": "sea laceファブリック",
+      "productName": "sea lace ファブリック",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "colors": {
-        "green|150": {
-          "color": "green",
-          "width": "150",
-          "available": true
-        },
-        "charcoal|150": {
-          "color": "charcoal",
-          "width": "150",
-          "available": true
-        },
-        "black|150": {
-          "color": "black",
-          "width": "150",
-          "available": false
-        }
-      },
+      "colors": {},
       "colorsInitialized": true
     },
     "FC0520": {
