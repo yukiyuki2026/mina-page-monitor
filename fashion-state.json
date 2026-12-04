@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -136,7 +136,7 @@
     "HN0081": {
       "productId": "HN0081",
       "productName": "FLUFFY TRIANGLESCARF＜hikaru noguchi＞",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -147,13 +147,13 @@
           "label": "green / FREE",
           "available": false
         },
-        "blue / free": {
-          "label": "blue / FREE",
-          "available": false
+        "30 / 0 / blue": {
+          "label": "30 / 0 / blue",
+          "available": true
         },
-        "pink / free": {
-          "label": "pink / FREE",
-          "available": false
+        "41 / 0 / pink": {
+          "label": "41 / 0 / pink",
+          "available": true
         },
         "選択肢5": {
           "label": "選択肢5",
@@ -1064,27 +1064,31 @@
     "AEA9523": {
       "productId": "AEA9523",
       "productName": "tambourinepocket bag2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "pink beige / free": {
-          "label": "pink beige / FREE",
-          "available": false
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "5 / 0 / pink beige": {
+          "label": "5 / 0 / pink beige",
+          "available": true
         },
         "navy / free": {
           "label": "navy / FREE",
           "available": false
         },
-        "blue green / free": {
-          "label": "blue green / FREE",
-          "available": false
+        "68 / 0 / blue green": {
+          "label": "68 / 0 / blue green",
+          "available": true
         },
-        "選択肢5": {
-          "label": "選択肢5",
+        "選択肢6": {
+          "label": "選択肢6",
           "available": false
         }
       },
@@ -1338,7 +1342,7 @@
     "AEA5481S": {
       "productId": "AEA5481S",
       "productName": "rosyスカート",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -1352,6 +1356,10 @@
         "navy / 36 / 38": {
           "label": "navy / 36 / 38",
           "available": false
+        },
+        "50 / 36 / brown": {
+          "label": "50 / 36 / brown",
+          "available": true
         },
         "brown / 36 / 38": {
           "label": "brown / 36 / 38",
