@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 50,
+  "detailCursor": 60,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -140,7 +140,7 @@
     "HN0081": {
       "productId": "HN0081",
       "productName": "FLUFFY TRIANGLESCARF＜hikaru noguchi＞",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -1064,7 +1064,7 @@
     "AEA9523": {
       "productId": "AEA9523",
       "productName": "tambourinepocket bag2026-27 a/w",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
