@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -32,6 +32,10 @@
           "label": "6",
           "available": true
         },
+        "7": {
+          "label": "7",
+          "available": true
+        },
         "20 / 0 / green": {
           "label": "20 / 0 / green",
           "available": true
@@ -40,16 +44,16 @@
           "label": "30 / 0 / blue",
           "available": true
         },
-        "41 / 0 / pink": {
-          "label": "41 / 0 / pink",
-          "available": true
+        "pink / free": {
+          "label": "pink / FREE",
+          "available": false
         },
         "60 / 0 / gray": {
           "label": "60 / 0 / gray",
           "available": true
         },
-        "選択肢11": {
-          "label": "選択肢11",
+        "選択肢12": {
+          "label": "選択肢12",
           "available": false
         }
       },
@@ -89,17 +93,17 @@
           "label": "7",
           "available": true
         },
-        "ivory / free": {
-          "label": "ivory / FREE",
-          "available": false
+        "7 / 0 / ivory": {
+          "label": "7 / 0 / ivory",
+          "available": true
         },
         "20 / 0 / green": {
           "label": "20 / 0 / green",
           "available": true
         },
-        "blue / free": {
-          "label": "blue / FREE",
-          "available": false
+        "30 / 0 / blue": {
+          "label": "30 / 0 / blue",
+          "available": true
         },
         "選択肢11": {
           "label": "選択肢11",
@@ -184,13 +188,17 @@
           "label": "4",
           "available": true
         },
+        "5": {
+          "label": "5",
+          "available": true
+        },
         "15 / 0 / orange": {
           "label": "15 / 0 / orange",
           "available": true
         },
-        "blue / free": {
-          "label": "blue / FREE",
-          "available": false
+        "30 / 0 / blue": {
+          "label": "30 / 0 / blue",
+          "available": true
         },
         "32 / 0 / navy": {
           "label": "32 / 0 / navy",
@@ -200,8 +208,8 @@
           "label": "41 / 0 / pink",
           "available": true
         },
-        "選択肢9": {
-          "label": "選択肢9",
+        "選択肢10": {
+          "label": "選択肢10",
           "available": false
         }
       },
