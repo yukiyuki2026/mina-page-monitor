@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -1234,7 +1234,7 @@
         },
         "navy s l / l": {
           "label": "navy S L / L",
-          "available": false
+          "available": true
         },
         "blue gray s l / s": {
           "label": "blue gray S L / S",
@@ -1737,7 +1737,7 @@
     "AEA7029": {
       "productId": "AEA7029",
       "productName": "adelieルームスリッパ",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -1746,11 +1746,11 @@
         },
         "beige m l / m": {
           "label": "beige M L / M",
-          "available": false
+          "available": true
         },
         "beige m l / l": {
           "label": "beige M L / L",
-          "available": false
+          "available": true
         },
         "mustard m l / m": {
           "label": "mustard M L / M",
@@ -1758,7 +1758,7 @@
         },
         "mustard m l / l": {
           "label": "mustard M L / L",
-          "available": false
+          "available": true
         },
         "dark green m l / m": {
           "label": "dark green M L / M",
@@ -2468,15 +2468,15 @@
         },
         "beige xxs xs s m / s": {
           "label": "beige XXS XS S M / S",
-          "available": false
+          "available": true
         },
         "beige xxs xs s m / m": {
           "label": "beige XXS XS S M / M",
           "available": true
         },
-        "light green xxs xs s m / xxs": {
-          "label": "light green XXS XS S M / XXS",
-          "available": false
+        "0x / light green xxs xs s m / xxs": {
+          "label": "0X / light green XXS XS S M / XXS",
+          "available": true
         },
         "light green xxs xs s m / xs": {
           "label": "light green XXS XS S M / XS",
