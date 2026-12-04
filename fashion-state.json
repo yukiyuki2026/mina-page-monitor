@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 50,
+  "detailCursor": 60,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -111,7 +111,7 @@
     "HN0078": {
       "productId": "HN0078",
       "productName": "OPEN LONG MITTENS＜hikaru noguchi＞",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -122,9 +122,9 @@
           "label": "blue / FREE",
           "available": false
         },
-        "pink / free": {
-          "label": "pink / FREE",
-          "available": false
+        "41 / 0 / pink": {
+          "label": "41 / 0 / pink",
+          "available": true
         },
         "選択肢4": {
           "label": "選択肢4",
@@ -2273,7 +2273,7 @@
     },
     "AEA7897": {
       "productId": "AEA7897",
-      "productName": "iloコサージュ2026-27 a/w",
+      "productName": "iloブローチ2026-27 a/w",
       "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
@@ -5127,7 +5127,7 @@
     "DN4651": {
       "productId": "DN4651",
       "productName": "fêteロールアップデニム",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -5141,6 +5141,10 @@
         "gray / 34 / 36": {
           "label": "gray / 34 / 36",
           "available": false
+        },
+        "60 / 40 / gray": {
+          "label": "60 / 40 / gray",
+          "available": true
         },
         "black / 34 / 36": {
           "label": "black / 34 / 36",
