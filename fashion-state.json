@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -531,7 +531,7 @@
     "AEA6864S": {
       "productId": "AEA6864S",
       "productName": "tambourineコート",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -541,6 +541,10 @@
         "beige / 36 / 38": {
           "label": "beige / 36 / 38",
           "available": false
+        },
+        "32 / 36 / navy": {
+          "label": "32 / 36 / navy",
+          "available": true
         },
         "navy / 36 / 38": {
           "label": "navy / 36 / 38",
@@ -556,28 +560,28 @@
     "AEA9542": {
       "productId": "AEA9542",
       "productName": "tambourineuzura bag2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "green / free": {
-          "label": "green / FREE",
-          "available": false
+        "20 / 0 / green": {
+          "label": "20 / 0 / green",
+          "available": true
         },
         "navy / free": {
           "label": "navy / FREE",
           "available": false
         },
-        "gray / free": {
-          "label": "gray / FREE",
-          "available": false
+        "60 / 0 / gray": {
+          "label": "60 / 0 / gray",
+          "available": true
         },
-        "black / free": {
-          "label": "black / FREE",
-          "available": false
+        "98 / 0 / black": {
+          "label": "98 / 0 / black",
+          "available": true
         },
         "選択肢6": {
           "label": "選択肢6",
@@ -1607,9 +1611,9 @@
           "label": "1",
           "available": true
         },
-        "ecru / 36-38 / 40-42": {
-          "label": "ecru / 36-38 / 40-42",
-          "available": false
+        "8 / 83 / ecru": {
+          "label": "8 / 83 / ecru",
+          "available": true
         },
         "8 / 8a / ecru": {
           "label": "8 / 8A / ecru",
@@ -2239,9 +2243,9 @@
           "label": "55 / 40 / camel",
           "available": true
         },
-        "black / 36 / 38": {
-          "label": "black / 36 / 38",
-          "available": false
+        "98 / 36 / black": {
+          "label": "98 / 36 / black",
+          "available": true
         },
         "98 / 38 / black": {
           "label": "98 / 38 / black",
@@ -2401,6 +2405,10 @@
         },
         "0 / 8a / white": {
           "label": "0 / 8A / white",
+          "available": true
+        },
+        "98 / 83 / black": {
+          "label": "98 / 83 / black",
           "available": true
         },
         "black / 36-38 / 40-42": {
@@ -2758,9 +2766,9 @@
           "label": "20 / 36 / green",
           "available": true
         },
-        "green / 36 / 38": {
-          "label": "green / 36 / 38",
-          "available": false
+        "20 / 38 / green": {
+          "label": "20 / 38 / green",
+          "available": true
         },
         "20 / 40 / green": {
           "label": "20 / 40 / green",
@@ -2979,16 +2987,16 @@
     "AEA7877": {
       "productId": "AEA7877",
       "productName": "shoulder strap2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "white / free": {
-          "label": "white / FREE",
-          "available": false
+        "0 / white / free": {
+          "label": "0 / white / FREE",
+          "available": true
         },
         "brown / free": {
           "label": "brown / FREE",
