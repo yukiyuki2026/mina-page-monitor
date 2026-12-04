@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 20,
+  "detailCursor": 30,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -1195,9 +1195,9 @@
           "label": "navy XXS XS S M / M",
           "available": true
         },
-        "light brown xxs xs s m / xxs": {
-          "label": "light brown XXS XS S M / XXS",
-          "available": false
+        "0x / light brown xxs xs s m / xxs": {
+          "label": "0X / light brown XXS XS S M / XXS",
+          "available": true
         },
         "light brown xxs xs s m / xs": {
           "label": "light brown XXS XS S M / XS",
@@ -1360,7 +1360,7 @@
         },
         "light blue xxs xs s m l / xs": {
           "label": "light blue XXS XS S M L / XS",
-          "available": false
+          "available": true
         },
         "light blue xxs xs s m l / s": {
           "label": "light blue XXS XS S M L / S",
@@ -1485,7 +1485,7 @@
         },
         "charcoal xxs xs s m l / xs": {
           "label": "charcoal XXS XS S M L / XS",
-          "available": false
+          "available": true
         },
         "charcoal xxs xs s m l / s": {
           "label": "charcoal XXS XS S M L / S",
@@ -1526,7 +1526,7 @@
         },
         "light blue xxs xs s m l / xs": {
           "label": "light blue XXS XS S M L / XS",
-          "available": false
+          "available": true
         },
         "light blue xxs xs s m l / s": {
           "label": "light blue XXS XS S M L / S",
@@ -1546,7 +1546,7 @@
         },
         "light gray xxs xs s m l / xs": {
           "label": "light gray XXS XS S M L / XS",
-          "available": false
+          "available": true
         },
         "light gray xxs xs s m l / s": {
           "label": "light gray XXS XS S M L / S",
