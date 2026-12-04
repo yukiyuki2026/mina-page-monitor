@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -40,9 +40,9 @@
           "label": "20 / 0 / green",
           "available": true
         },
-        "30 / 0 / blue": {
-          "label": "30 / 0 / blue",
-          "available": true
+        "blue / free": {
+          "label": "blue / FREE",
+          "available": false
         },
         "pink / free": {
           "label": "pink / FREE",
@@ -126,9 +126,9 @@
           "label": "blue / FREE",
           "available": false
         },
-        "41 / 0 / pink": {
-          "label": "41 / 0 / pink",
-          "available": true
+        "pink / free": {
+          "label": "pink / FREE",
+          "available": false
         },
         "選択肢4": {
           "label": "選択肢4",
@@ -155,9 +155,9 @@
           "label": "30 / 0 / blue",
           "available": true
         },
-        "41 / 0 / pink": {
-          "label": "41 / 0 / pink",
-          "available": true
+        "pink / free": {
+          "label": "pink / FREE",
+          "available": false
         },
         "選択肢5": {
           "label": "選択肢5",
@@ -204,9 +204,9 @@
           "label": "32 / 0 / navy",
           "available": true
         },
-        "41 / 0 / pink": {
-          "label": "41 / 0 / pink",
-          "available": true
+        "pink / free": {
+          "label": "pink / FREE",
+          "available": false
         },
         "選択肢10": {
           "label": "選択肢10",
