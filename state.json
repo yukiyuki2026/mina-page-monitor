@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -1012,10 +1012,26 @@
     },
     "FC0570PBPB": {
       "productId": "FC0570PBPB",
-      "productName": "pomppia ファブリック",
+      "productName": "pomppiaファブリック",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "colors": {},
+      "colors": {
+        "beige|156": {
+          "color": "beige",
+          "width": "156",
+          "available": false
+        },
+        "blue|156": {
+          "color": "blue",
+          "width": "156",
+          "available": false
+        },
+        "brown|156": {
+          "color": "brown",
+          "width": "156",
+          "available": false
+        }
+      },
       "colorsInitialized": true
     },
     "FC0568": {
