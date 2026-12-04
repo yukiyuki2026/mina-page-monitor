@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 70,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -309,22 +309,22 @@
         "clear white|155": {
           "color": "clear white",
           "width": "155",
-          "available": true
+          "available": false
         },
         "natural white|155": {
           "color": "natural white",
           "width": "155",
-          "available": true
+          "available": false
         },
         "light beige|155": {
           "color": "light beige",
           "width": "155",
-          "available": true
+          "available": false
         },
         "ecru|155": {
           "color": "ecru",
           "width": "155",
-          "available": true
+          "available": false
         },
         "light yellow|155": {
           "color": "light yellow",
