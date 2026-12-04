@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 50,
+  "detailCursor": 60,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -1995,17 +1995,21 @@
           "label": "32 / 2 / navy",
           "available": true
         },
-        "navy / s / m": {
-          "label": "navy / S / M",
-          "available": false
+        "32 / 3 / navy": {
+          "label": "32 / 3 / navy",
+          "available": true
+        },
+        "32 / 4 / navy": {
+          "label": "32 / 4 / navy",
+          "available": true
         },
         "47 / 2 / light pink": {
           "label": "47 / 2 / light pink",
           "available": true
         },
-        "light pink / s / m": {
-          "label": "light pink / S / M",
-          "available": false
+        "47 / 3 / light pink": {
+          "label": "47 / 3 / light pink",
+          "available": true
         },
         "47 / 4 / light pink": {
           "label": "47 / 4 / light pink",
@@ -2014,6 +2018,10 @@
         "brown / s / m": {
           "label": "brown / S / M",
           "available": false
+        },
+        "50 / 4 / brown": {
+          "label": "50 / 4 / brown",
+          "available": true
         },
         "59 / 2 / green gray": {
           "label": "59 / 2 / green gray",
