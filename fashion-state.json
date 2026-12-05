@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 20,
+  "detailCursor": 30,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -876,7 +876,7 @@
     "AEA9538": {
       "productId": "AEA9538",
       "productName": "tambourineエッグバッグ2026-27 a/w",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -5846,7 +5846,7 @@
     "AEA3250": {
       "productId": "AEA3250",
       "productName": "iloドレス2026-27 a/w HERITAGE",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
