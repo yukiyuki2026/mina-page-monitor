@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -3734,9 +3734,9 @@
           "label": "7 / 38 / ivory",
           "available": true
         },
-        "ivory / 36 / 38": {
-          "label": "ivory / 36 / 38",
-          "available": false
+        "7 / 40 / ivory": {
+          "label": "7 / 40 / ivory",
+          "available": true
         },
         "20 / 36 / green": {
           "label": "20 / 36 / green",
@@ -5290,6 +5290,10 @@
         },
         "60 / 40 / gray": {
           "label": "60 / 40 / gray",
+          "available": true
+        },
+        "98 / 36 / black": {
+          "label": "98 / 36 / black",
           "available": true
         },
         "black / 36 / 38": {
