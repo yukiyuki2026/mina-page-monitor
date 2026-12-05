@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 50,
+  "detailCursor": 60,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -49,13 +49,21 @@
           "label": "1",
           "available": true
         },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
         "orange free / free": {
           "label": "orange FREE / FREE",
           "available": true
         },
         "light blue free / free": {
           "label": "light blue FREE / FREE",
-          "available": false
+          "available": true
         },
         "brown free / free": {
           "label": "brown FREE / FREE",
@@ -65,8 +73,8 @@
           "label": "gray FREE / FREE",
           "available": true
         },
-        "選択肢6": {
-          "label": "選択肢6",
+        "選択肢8": {
+          "label": "選択肢8",
           "available": false
         }
       },
@@ -1852,7 +1860,7 @@
     "ACA7595": {
       "productId": "ACA7595",
       "productName": "metsäブランケット",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -1865,7 +1873,7 @@
         },
         "black xs / xs": {
           "label": "black XS / XS",
-          "available": false
+          "available": true
         },
         "blue green xs / xs": {
           "label": "blue green XS / XS",
