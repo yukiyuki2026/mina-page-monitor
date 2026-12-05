@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -20,10 +20,6 @@
           "label": "3",
           "available": true
         },
-        "4": {
-          "label": "4",
-          "available": true
-        },
         "green / free": {
           "label": "green / FREE",
           "available": false
@@ -40,8 +36,8 @@
           "label": "60 / 0 / gray",
           "available": true
         },
-        "選択肢9": {
-          "label": "選択肢9",
+        "選択肢8": {
+          "label": "選択肢8",
           "available": false
         }
       },
@@ -176,10 +172,6 @@
           "label": "4",
           "available": true
         },
-        "5": {
-          "label": "5",
-          "available": true
-        },
         "orange / free": {
           "label": "orange / FREE",
           "available": false
@@ -196,8 +188,8 @@
           "label": "pink / FREE",
           "available": false
         },
-        "選択肢10": {
-          "label": "選択肢10",
+        "選択肢9": {
+          "label": "選択肢9",
           "available": false
         }
       },
@@ -5570,7 +5562,7 @@
     },
     "SH0450": {
       "productId": "SH0450",
-      "productName": "ヘッドアクセサリーkide＜hitomi shinoyama＞",
+      "productName": "kideヘッドアクセサリー＜hitomi shinoyama＞",
       "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
