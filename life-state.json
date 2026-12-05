@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -467,68 +467,8 @@
       "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
-        "1": {
-          "label": "1",
-          "available": true
-        },
-        "2": {
-          "label": "2",
-          "available": true
-        },
-        "3": {
-          "label": "3",
-          "available": true
-        },
-        "4": {
-          "label": "4",
-          "available": true
-        },
-        "5": {
-          "label": "5",
-          "available": true
-        },
-        "6": {
-          "label": "6",
-          "available": true
-        },
-        "7": {
-          "label": "7",
-          "available": true
-        },
-        "8": {
-          "label": "8",
-          "available": true
-        },
-        "9": {
-          "label": "9",
-          "available": true
-        },
-        "10": {
-          "label": "10",
-          "available": true
-        },
-        "choucho navy s / s": {
-          "label": "choucho navy S / S",
-          "available": false
-        },
-        "tambourine dark navy l / l": {
-          "label": "tambourine dark navy L / L",
-          "available": true
-        },
-        "surplus pink s / s": {
-          "label": "surplus pink S / S",
-          "available": true
-        },
-        "nap blue s / s": {
-          "label": "nap blue S / S",
-          "available": true
-        },
-        "ilo navy s / s": {
-          "label": "ilo navy S / S",
-          "available": true
-        },
-        "選択肢16": {
-          "label": "選択肢16",
+        "選択肢1": {
+          "label": "選択肢1",
           "available": false
         }
       },
@@ -593,76 +533,8 @@
       "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
-        "1": {
-          "label": "1",
-          "available": true
-        },
-        "2": {
-          "label": "2",
-          "available": true
-        },
-        "3": {
-          "label": "3",
-          "available": true
-        },
-        "4": {
-          "label": "4",
-          "available": true
-        },
-        "5": {
-          "label": "5",
-          "available": true
-        },
-        "6": {
-          "label": "6",
-          "available": true
-        },
-        "7": {
-          "label": "7",
-          "available": true
-        },
-        "8": {
-          "label": "8",
-          "available": true
-        },
-        "9": {
-          "label": "9",
-          "available": true
-        },
-        "10": {
-          "label": "10",
-          "available": true
-        },
-        "run run run blue l / l": {
-          "label": "run run run blue L / L",
-          "available": false
-        },
-        "bird mix l / l": {
-          "label": "bird mix L / L",
-          "available": false
-        },
-        "rosy pink l / l": {
-          "label": "rosy pink L / L",
-          "available": true
-        },
-        "papurikko black l / l": {
-          "label": "papurikko black L / L",
-          "available": true
-        },
-        "floraleaf navy l / l": {
-          "label": "floraleaf navy L / L",
-          "available": false
-        },
-        "carnival dark navy l / l": {
-          "label": "carnival dark navy L / L",
-          "available": false
-        },
-        "troll black l / l": {
-          "label": "troll black L / L",
-          "available": true
-        },
-        "選択肢18": {
-          "label": "選択肢18",
+        "選択肢1": {
+          "label": "選択肢1",
           "available": false
         }
       },
