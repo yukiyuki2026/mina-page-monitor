@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -5844,23 +5844,10 @@
     },
     "EV2143": {
       "productId": "EV2143",
-      "productName": "kukkaぬいぐるみ -pink beige-",
+      "productName": "こちらの商品は掲載を終了いたしました。",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "variations": {
-        "1": {
-          "label": "1",
-          "available": true
-        },
-        "ecru / free": {
-          "label": "ecru / FREE",
-          "available": false
-        },
-        "選択肢3": {
-          "label": "選択肢3",
-          "available": false
-        }
-      },
+      "variations": {},
       "variationsInitialized": true
     },
     "EV2144": {
