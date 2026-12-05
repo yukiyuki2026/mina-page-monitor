@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -226,7 +226,7 @@
         },
         "one day white free / free": {
           "label": "one day white FREE / FREE",
-          "available": true
+          "available": false
         },
         "carnival dark navy free / free": {
           "label": "carnival dark navy FREE / FREE",
