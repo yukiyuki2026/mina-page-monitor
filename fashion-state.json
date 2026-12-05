@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -3852,10 +3852,6 @@
         "black / s / l": {
           "label": "black / S / L",
           "available": false
-        },
-        "98 / 4 / black": {
-          "label": "98 / 4 / black",
-          "available": true
         },
         "選択肢14": {
           "label": "選択肢14",
