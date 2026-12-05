@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -4993,7 +4993,7 @@
         },
         "mix free / free": {
           "label": "mix FREE / FREE",
-          "available": true
+          "available": false
         },
         "選択肢4": {
           "label": "選択肢4",
@@ -5305,7 +5305,7 @@
     },
     "RG0026": {
       "productId": "RG0026",
-      "productName": "「ma」 roundラグRonan Bouroullec",
+      "productName": "「ma」 roundラグ＜Ronan Bouroullec＞ preorder",
       "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
@@ -5313,104 +5313,112 @@
           "label": "1",
           "available": true
         },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
         "light gray + beige s l / s": {
           "label": "light gray + beige S L / S",
-          "available": false
+          "available": true
         },
         "light gray + beige s l / l": {
           "label": "light gray + beige S L / L",
-          "available": false
+          "available": true
         },
         "light gray + dark green s l / s": {
           "label": "light gray + dark green S L / S",
-          "available": false
+          "available": true
         },
         "light gray + dark green s l / l": {
           "label": "light gray + dark green S L / L",
-          "available": false
+          "available": true
         },
         "light gray + black s l / s": {
           "label": "light gray + black S L / S",
-          "available": false
+          "available": true
         },
         "light gray + black s l / l": {
           "label": "light gray + black S L / L",
-          "available": false
+          "available": true
         },
         "smoky pink + beige s l / s": {
           "label": "smoky pink + beige S L / S",
-          "available": false
+          "available": true
         },
         "smoky pink + beige s l / l": {
           "label": "smoky pink + beige S L / L",
-          "available": false
+          "available": true
         },
         "smoky pink + dark green s l / s": {
           "label": "smoky pink + dark green S L / S",
-          "available": false
+          "available": true
         },
         "smoky pink + dark green s l / l": {
           "label": "smoky pink + dark green S L / L",
-          "available": false
+          "available": true
         },
         "smoky pink + black s l / s": {
           "label": "smoky pink + black S L / S",
-          "available": false
+          "available": true
         },
         "smoky pink + black s l / l": {
           "label": "smoky pink + black S L / L",
-          "available": false
+          "available": true
         },
         "moss green + beige s l / s": {
           "label": "moss green + beige S L / S",
-          "available": false
+          "available": true
         },
         "moss green + beige s l / l": {
           "label": "moss green + beige S L / L",
-          "available": false
+          "available": true
         },
         "moss green + dark green s l / s": {
           "label": "moss green + dark green S L / S",
-          "available": false
+          "available": true
         },
         "moss green + dark green s l / l": {
           "label": "moss green + dark green S L / L",
-          "available": false
+          "available": true
         },
         "moss green + black s l / s": {
           "label": "moss green + black S L / S",
-          "available": false
+          "available": true
         },
         "moss green + black s l / l": {
           "label": "moss green + black S L / L",
-          "available": false
+          "available": true
         },
         "black + beige s l / s": {
           "label": "black + beige S L / S",
-          "available": false
+          "available": true
         },
         "black + beige s l / l": {
           "label": "black + beige S L / L",
-          "available": false
+          "available": true
         },
         "black + dark green s l / s": {
           "label": "black + dark green S L / S",
-          "available": false
+          "available": true
         },
         "black + dark green s l / l": {
           "label": "black + dark green S L / L",
-          "available": false
+          "available": true
         },
         "black + black s l / s": {
           "label": "black + black S L / S",
-          "available": false
+          "available": true
         },
         "black + black s l / l": {
           "label": "black + black S L / L",
-          "available": false
+          "available": true
         },
-        "選択肢26": {
-          "label": "選択肢26",
+        "選択肢28": {
+          "label": "選択肢28",
           "available": false
         }
       },
@@ -5418,19 +5426,197 @@
     },
     "RG0025": {
       "productId": "RG0025",
-      "productName": "「ma」 ovalラグ",
+      "productName": "「ma」 ovalラグ＜Ronan Bouroullec＞ preorder",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {},
-      "variationsInitialized": false
+      "variations": {
+        "1": {
+          "label": "1",
+          "available": true
+        },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "light gray + beige oval / oval": {
+          "label": "light gray + beige OVAL / OVAL",
+          "available": true
+        },
+        "light gray + dark green oval / oval": {
+          "label": "light gray + dark green OVAL / OVAL",
+          "available": true
+        },
+        "light gray + black oval / oval": {
+          "label": "light gray + black OVAL / OVAL",
+          "available": true
+        },
+        "smoky pink + beige oval / oval": {
+          "label": "smoky pink + beige OVAL / OVAL",
+          "available": true
+        },
+        "smoky pink + dark green oval / oval": {
+          "label": "smoky pink + dark green OVAL / OVAL",
+          "available": true
+        },
+        "smoky pink + black oval / oval": {
+          "label": "smoky pink + black OVAL / OVAL",
+          "available": true
+        },
+        "moss green + beige oval / oval": {
+          "label": "moss green + beige OVAL / OVAL",
+          "available": true
+        },
+        "moss green + dark green oval / oval": {
+          "label": "moss green + dark green OVAL / OVAL",
+          "available": true
+        },
+        "moss green + black oval / oval": {
+          "label": "moss green + black OVAL / OVAL",
+          "available": true
+        },
+        "black + beige oval / oval": {
+          "label": "black + beige OVAL / OVAL",
+          "available": true
+        },
+        "black + dark green oval / oval": {
+          "label": "black + dark green OVAL / OVAL",
+          "available": true
+        },
+        "black + black oval / oval": {
+          "label": "black + black OVAL / OVAL",
+          "available": true
+        },
+        "選択肢16": {
+          "label": "選択肢16",
+          "available": false
+        }
+      },
+      "variationsInitialized": true
     },
     "RG0028": {
       "productId": "RG0028",
-      "productName": "「ma」 rectangleラグ",
+      "productName": "「ma」 rectangleラグ＜Ronan Bouroullec＞ preorder",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {},
-      "variationsInitialized": false
+      "variations": {
+        "1": {
+          "label": "1",
+          "available": true
+        },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "light gray + beige s l / s": {
+          "label": "light gray + beige S L / S",
+          "available": true
+        },
+        "light gray + beige s l / l": {
+          "label": "light gray + beige S L / L",
+          "available": true
+        },
+        "light gray + dark green s l / s": {
+          "label": "light gray + dark green S L / S",
+          "available": true
+        },
+        "light gray + dark green s l / l": {
+          "label": "light gray + dark green S L / L",
+          "available": true
+        },
+        "light gray + black s l / s": {
+          "label": "light gray + black S L / S",
+          "available": true
+        },
+        "light gray + black s l / l": {
+          "label": "light gray + black S L / L",
+          "available": true
+        },
+        "smoky pink + beige s l / s": {
+          "label": "smoky pink + beige S L / S",
+          "available": true
+        },
+        "smoky pink + beige s l / l": {
+          "label": "smoky pink + beige S L / L",
+          "available": true
+        },
+        "smoky pink + dark green s l / s": {
+          "label": "smoky pink + dark green S L / S",
+          "available": true
+        },
+        "smoky pink + dark green s l / l": {
+          "label": "smoky pink + dark green S L / L",
+          "available": true
+        },
+        "smoky pink + black s l / s": {
+          "label": "smoky pink + black S L / S",
+          "available": true
+        },
+        "smoky pink + black s l / l": {
+          "label": "smoky pink + black S L / L",
+          "available": true
+        },
+        "moss green + beige s l / s": {
+          "label": "moss green + beige S L / S",
+          "available": true
+        },
+        "moss green + beige s l / l": {
+          "label": "moss green + beige S L / L",
+          "available": true
+        },
+        "moss green + dark green s l / s": {
+          "label": "moss green + dark green S L / S",
+          "available": true
+        },
+        "moss green + dark green s l / l": {
+          "label": "moss green + dark green S L / L",
+          "available": true
+        },
+        "moss green + black s l / s": {
+          "label": "moss green + black S L / S",
+          "available": true
+        },
+        "moss green + black s l / l": {
+          "label": "moss green + black S L / L",
+          "available": true
+        },
+        "black + beige s l / s": {
+          "label": "black + beige S L / S",
+          "available": true
+        },
+        "black + beige s l / l": {
+          "label": "black + beige S L / L",
+          "available": true
+        },
+        "black + dark green s l / s": {
+          "label": "black + dark green S L / S",
+          "available": true
+        },
+        "black + dark green s l / l": {
+          "label": "black + dark green S L / L",
+          "available": true
+        },
+        "black + black s l / s": {
+          "label": "black + black S L / S",
+          "available": true
+        },
+        "black + black s l / l": {
+          "label": "black + black S L / L",
+          "available": true
+        },
+        "選択肢28": {
+          "label": "選択肢28",
+          "available": false
+        }
+      },
+      "variationsInitialized": true
     }
   }
 }
