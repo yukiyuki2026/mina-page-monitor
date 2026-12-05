@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -557,6 +557,10 @@
         "navy / 36 / 38": {
           "label": "navy / 36 / 38",
           "available": false
+        },
+        "32 / 40 / navy": {
+          "label": "32 / 40 / navy",
+          "available": true
         },
         "選択肢8": {
           "label": "選択肢8",
@@ -1202,17 +1206,13 @@
           "label": "32 / 40 / navy",
           "available": true
         },
-        "60 / 36 / gray": {
-          "label": "60 / 36 / gray",
-          "available": true
+        "gray / 36 / 38": {
+          "label": "gray / 36 / 38",
+          "available": false
         },
         "60 / 38 / gray": {
           "label": "60 / 38 / gray",
           "available": true
-        },
-        "gray / 36 / 38": {
-          "label": "gray / 36 / 38",
-          "available": false
         },
         "選択肢13": {
           "label": "選択肢13",
@@ -5520,8 +5520,101 @@
       "productName": "chouchotraveler's",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {},
-      "variationsInitialized": false
+      "variations": {
+        "1": {
+          "label": "1",
+          "available": true
+        },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "4": {
+          "label": "4",
+          "available": true
+        },
+        "5": {
+          "label": "5",
+          "available": true
+        },
+        "6": {
+          "label": "6",
+          "available": true
+        },
+        "7": {
+          "label": "7",
+          "available": true
+        },
+        "8": {
+          "label": "8",
+          "available": true
+        },
+        "9": {
+          "label": "9",
+          "available": true
+        },
+        "10": {
+          "label": "10",
+          "available": true
+        },
+        "6 / 2 / beige": {
+          "label": "6 / 2 / beige",
+          "available": true
+        },
+        "6 / 3 / beige": {
+          "label": "6 / 3 / beige",
+          "available": true
+        },
+        "6 / 4 / beige": {
+          "label": "6 / 4 / beige",
+          "available": true
+        },
+        "30 / 2 / blue": {
+          "label": "30 / 2 / blue",
+          "available": true
+        },
+        "30 / 3 / blue": {
+          "label": "30 / 3 / blue",
+          "available": true
+        },
+        "30 / 4 / blue": {
+          "label": "30 / 4 / blue",
+          "available": true
+        },
+        "31 / 2 / light blue": {
+          "label": "31 / 2 / light blue",
+          "available": true
+        },
+        "31 / 3 / light blue": {
+          "label": "31 / 3 / light blue",
+          "available": true
+        },
+        "31 / 4 / light blue": {
+          "label": "31 / 4 / light blue",
+          "available": true
+        },
+        "charcoal / s / m": {
+          "label": "charcoal / S / M",
+          "available": false
+        },
+        "65 / 3 / charcoal": {
+          "label": "65 / 3 / charcoal",
+          "available": true
+        },
+        "65 / 4 / charcoal": {
+          "label": "65 / 4 / charcoal",
+          "available": true
+        },
+        "選択肢23": {
+          "label": "選択肢23",
+          "available": false
+        }
+      },
+      "variationsInitialized": true
     },
     "SH0452": {
       "productId": "SH0452",
