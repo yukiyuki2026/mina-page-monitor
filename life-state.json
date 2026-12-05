@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -735,10 +735,6 @@
           "label": "1",
           "available": true
         },
-        "2": {
-          "label": "2",
-          "available": true
-        },
         "fogland yellow free / free": {
           "label": "fogland yellow FREE / FREE",
           "available": false
@@ -787,8 +783,8 @@
           "label": "happy bloom dark green FREE / FREE",
           "available": false
         },
-        "選択肢15": {
-          "label": "選択肢15",
+        "選択肢14": {
+          "label": "選択肢14",
           "available": false
         }
       },
