@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -1023,7 +1023,7 @@
     "AEA3252": {
       "productId": "AEA3252",
       "productName": "paraabeliドレス2026-27 a/w",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -3019,7 +3019,7 @@
     "AEA7877": {
       "productId": "AEA7877",
       "productName": "shoulder strap2026-27 a/w",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
