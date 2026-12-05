@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -24,21 +24,9 @@
           "label": "4",
           "available": true
         },
-        "5": {
-          "label": "5",
-          "available": true
-        },
-        "6": {
-          "label": "6",
-          "available": true
-        },
-        "7": {
-          "label": "7",
-          "available": true
-        },
-        "20 / 0 / green": {
-          "label": "20 / 0 / green",
-          "available": true
+        "green / free": {
+          "label": "green / FREE",
+          "available": false
         },
         "blue / free": {
           "label": "blue / FREE",
@@ -52,8 +40,8 @@
           "label": "60 / 0 / gray",
           "available": true
         },
-        "選択肢12": {
-          "label": "選択肢12",
+        "選択肢9": {
+          "label": "選択肢9",
           "available": false
         }
       },
@@ -192,13 +180,13 @@
           "label": "5",
           "available": true
         },
-        "15 / 0 / orange": {
-          "label": "15 / 0 / orange",
-          "available": true
+        "orange / free": {
+          "label": "orange / FREE",
+          "available": false
         },
-        "30 / 0 / blue": {
-          "label": "30 / 0 / blue",
-          "available": true
+        "blue / free": {
+          "label": "blue / FREE",
+          "available": false
         },
         "32 / 0 / navy": {
           "label": "32 / 0 / navy",
@@ -5582,11 +5570,36 @@
     },
     "SH0450": {
       "productId": "SH0450",
-      "productName": "ヘッドアクセサリーkide",
+      "productName": "ヘッドアクセサリーkide＜hitomi shinoyama＞",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {},
-      "variationsInitialized": false
+      "variations": {
+        "1": {
+          "label": "1",
+          "available": true
+        },
+        "10 / 0 / yellow": {
+          "label": "10 / 0 / yellow",
+          "available": true
+        },
+        "20 / 0 / green": {
+          "label": "20 / 0 / green",
+          "available": true
+        },
+        "32 / 0 / navy": {
+          "label": "32 / 0 / navy",
+          "available": true
+        },
+        "black / free": {
+          "label": "black / FREE",
+          "available": false
+        },
+        "選択肢6": {
+          "label": "選択肢6",
+          "available": false
+        }
+      },
+      "variationsInitialized": true
     },
     "AEA7030": {
       "productId": "AEA7030",
@@ -5691,11 +5704,32 @@
     },
     "SH0452": {
       "productId": "SH0452",
-      "productName": "wolf & flowerニットベレー",
+      "productName": "wolf & flowerニットベレー＜hitomi shinoyama＞",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "variations": {},
-      "variationsInitialized": false
+      "variations": {
+        "1": {
+          "label": "1",
+          "available": true
+        },
+        "mustard / free": {
+          "label": "mustard / FREE",
+          "available": false
+        },
+        "navy / free": {
+          "label": "navy / FREE",
+          "available": false
+        },
+        "blue gray / free": {
+          "label": "blue gray / FREE",
+          "available": false
+        },
+        "選択肢5": {
+          "label": "選択肢5",
+          "available": false
+        }
+      },
+      "variationsInitialized": true
     },
     "AEA7960S": {
       "productId": "AEA7960S",
@@ -5724,11 +5758,32 @@
     },
     "SH0453": {
       "productId": "SH0453",
-      "productName": "wolf & flowerニットバッグ",
+      "productName": "wolf & flowerニットバッグ＜hitomi shinoyama＞",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "variations": {},
-      "variationsInitialized": false
+      "variations": {
+        "1": {
+          "label": "1",
+          "available": true
+        },
+        "mustard / free": {
+          "label": "mustard / FREE",
+          "available": false
+        },
+        "navy / free": {
+          "label": "navy / FREE",
+          "available": false
+        },
+        "blue gray / free": {
+          "label": "blue gray / FREE",
+          "available": false
+        },
+        "選択肢5": {
+          "label": "選択肢5",
+          "available": false
+        }
+      },
+      "variationsInitialized": true
     },
     "AEA9711": {
       "productId": "AEA9711",
@@ -5757,11 +5812,32 @@
     },
     "SH0451": {
       "productId": "SH0451",
-      "productName": "wolf & flowerニットキャップ",
+      "productName": "wolf & flowerニットキャップ＜hitomi shinoyama＞",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "variations": {},
-      "variationsInitialized": false
+      "variations": {
+        "1": {
+          "label": "1",
+          "available": true
+        },
+        "mustard / free": {
+          "label": "mustard / FREE",
+          "available": false
+        },
+        "navy / free": {
+          "label": "navy / FREE",
+          "available": false
+        },
+        "blue gray / free": {
+          "label": "blue gray / FREE",
+          "available": false
+        },
+        "選択肢5": {
+          "label": "選択肢5",
+          "available": false
+        }
+      },
+      "variationsInitialized": true
     },
     "AEA3250": {
       "productId": "AEA3250",
