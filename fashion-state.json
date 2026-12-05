@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -899,9 +899,9 @@
           "label": "32 / 0 / navy",
           "available": true
         },
-        "68 / 0 / blue green": {
-          "label": "68 / 0 / blue green",
-          "available": true
+        "blue green / free": {
+          "label": "blue green / FREE",
+          "available": false
         },
         "選択肢5": {
           "label": "選択肢5",
@@ -5724,11 +5724,68 @@
     },
     "AEA9519": {
       "productId": "AEA9519",
-      "productName": "tambourinemuffin bag",
+      "productName": "tambourinemuffin bag2026-27 a/w",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {},
-      "variationsInitialized": false
+      "variations": {
+        "1": {
+          "label": "1",
+          "available": true
+        },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "4": {
+          "label": "4",
+          "available": true
+        },
+        "5": {
+          "label": "5",
+          "available": true
+        },
+        "6": {
+          "label": "6",
+          "available": true
+        },
+        "7": {
+          "label": "7",
+          "available": true
+        },
+        "8": {
+          "label": "8",
+          "available": true
+        },
+        "9": {
+          "label": "9",
+          "available": true
+        },
+        "10": {
+          "label": "10",
+          "available": true
+        },
+        "5 / 2 / pink beige": {
+          "label": "5 / 2 / pink beige",
+          "available": true
+        },
+        "32 / 2 / navy": {
+          "label": "32 / 2 / navy",
+          "available": true
+        },
+        "68 / 2 / blue green": {
+          "label": "68 / 2 / blue green",
+          "available": true
+        },
+        "選択肢14": {
+          "label": "選択肢14",
+          "available": false
+        }
+      },
+      "variationsInitialized": true
     }
   }
 }
