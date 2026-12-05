@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -526,7 +526,7 @@
         },
         "run run run blue free / free": {
           "label": "run run run blue FREE / FREE",
-          "available": true
+          "available": false
         },
         "musica pink beige free / free": {
           "label": "musica pink beige FREE / FREE",
