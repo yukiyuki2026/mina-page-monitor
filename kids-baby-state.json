@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -6015,6 +6015,22 @@
         }
       },
       "variationsInitialized": true
+    },
+    "AEA7430PS": {
+      "productId": "AEA7430PS",
+      "productName": "リフレクターチャーム",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
+    },
+    "AEA7429P": {
+      "productId": "AEA7429P",
+      "productName": "chouchoバックパック",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
     }
   }
 }
