@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -1984,7 +1984,7 @@
     "ACA7595": {
       "productId": "ACA7595",
       "productName": "metsäブランケット",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
