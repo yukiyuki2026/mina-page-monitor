@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -626,7 +626,7 @@
     "AEA9501": {
       "productId": "AEA9501",
       "productName": "knollretki2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -637,9 +637,9 @@
           "label": "green / FREE",
           "available": false
         },
-        "navy / free": {
-          "label": "navy / FREE",
-          "available": false
+        "32 / 0 / navy": {
+          "label": "32 / 0 / navy",
+          "available": true
         },
         "選択肢4": {
           "label": "選択肢4",
@@ -5486,6 +5486,86 @@
         }
       },
       "variationsInitialized": true
+    },
+    "AEA9585S": {
+      "productId": "AEA9585S",
+      "productName": "tanto bag",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
+    },
+    "SH0450": {
+      "productId": "SH0450",
+      "productName": "ヘッドアクセサリーkide",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
+    },
+    "AEA7030": {
+      "productId": "AEA7030",
+      "productName": "chouchotraveler's",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
+    },
+    "SH0452": {
+      "productId": "SH0452",
+      "productName": "wolf & flowerニットベレー",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
+    },
+    "AEA7960S": {
+      "productId": "AEA7960S",
+      "productName": "ブローチtroll",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
+    },
+    "SH0453": {
+      "productId": "SH0453",
+      "productName": "wolf & flowerニットバッグ",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
+    },
+    "AEA9711": {
+      "productId": "AEA9711",
+      "productName": "tambourineショルダーバッグ",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
+    },
+    "SH0451": {
+      "productId": "SH0451",
+      "productName": "wolf & flowerニットキャップ",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
+    },
+    "AEA3250": {
+      "productId": "AEA3250",
+      "productName": "iloドレス",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
+    },
+    "AEA9519": {
+      "productId": "AEA9519",
+      "productName": "tambourinemuffin bag",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
     }
   }
 }
