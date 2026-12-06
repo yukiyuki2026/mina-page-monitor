@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -399,9 +399,9 @@
           "label": "61 / 17 / light gray",
           "available": true
         },
-        "61 / 160 / light gray": {
-          "label": "61 / 160 / light gray",
-          "available": true
+        "light gray / 110 / 120": {
+          "label": "light gray / 110 / 120",
+          "available": false
         },
         "98 / 11 / black": {
           "label": "98 / 11 / black",
@@ -466,10 +466,6 @@
         },
         "0 / 17 / white": {
           "label": "0 / 17 / white",
-          "available": true
-        },
-        "0 / 160 / white": {
-          "label": "0 / 160 / white",
           "available": true
         },
         "27 / 10 / mint": {
@@ -1151,9 +1147,9 @@
           "label": "31 / 12 / light blue",
           "available": true
         },
-        "31 / 16 / light blue": {
-          "label": "31 / 16 / light blue",
-          "available": true
+        "light blue / 100 / 120": {
+          "label": "light blue / 100 / 120",
+          "available": false
         },
         "32 / 10 / navy": {
           "label": "32 / 10 / navy",
