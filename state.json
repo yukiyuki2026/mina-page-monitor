@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 20,
+  "detailCursor": 30,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -955,7 +955,7 @@
     "FC0569NBGW": {
       "productId": "FC0569NBGW",
       "productName": "forest tileファブリック",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "colors": {
         "white|150": {
