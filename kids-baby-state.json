@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -650,17 +650,13 @@
           "label": "27 / 13 / mint",
           "available": true
         },
-        "27 / 16 / mint": {
-          "label": "27 / 16 / mint",
-          "available": true
+        "mint / 100 / 110": {
+          "label": "mint / 100 / 110",
+          "available": false
         },
         "27 / 17 / mint": {
           "label": "27 / 17 / mint",
           "available": true
-        },
-        "mint / 100 / 110": {
-          "label": "mint / 100 / 110",
-          "available": false
         },
         "98 / 10 / black": {
           "label": "98 / 10 / black",
