@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -3474,10 +3474,6 @@
         },
         "10 / 16 / yellow": {
           "label": "10 / 16 / yellow",
-          "available": true
-        },
-        "10 / 17 / yellow": {
-          "label": "10 / 17 / yellow",
           "available": true
         },
         "41 / 9 / pink": {
