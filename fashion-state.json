@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 50,
+  "detailCursor": 60,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -451,10 +451,6 @@
         },
         "12 / 36 / mustard": {
           "label": "12 / 36 / mustard",
-          "available": true
-        },
-        "12 / 37 / mustard": {
-          "label": "12 / 37 / mustard",
           "available": true
         },
         "12 / 38 / mustard": {
