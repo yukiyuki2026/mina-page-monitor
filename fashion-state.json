@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -573,7 +573,7 @@
     "AEA4693": {
       "productId": "AEA4693",
       "productName": "tambourineパンツ",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -583,6 +583,10 @@
         "green / 36 / 38": {
           "label": "green / 36 / 38",
           "available": false
+        },
+        "20 / 38 / green": {
+          "label": "20 / 38 / green",
+          "available": true
         },
         "black / 36 / 38": {
           "label": "black / 36 / 38",
