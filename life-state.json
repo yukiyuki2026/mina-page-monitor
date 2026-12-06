@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 20,
+  "detailCursor": 30,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -1802,7 +1802,7 @@
         },
         "mustard m l / l": {
           "label": "mustard M L / L",
-          "available": true
+          "available": false
         },
         "dark green m l / m": {
           "label": "dark green M L / M",
