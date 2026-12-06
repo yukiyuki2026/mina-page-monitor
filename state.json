@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -810,7 +810,7 @@
     "FC0578BBDN": {
       "productId": "FC0578BBDN",
       "productName": "tambourineファブリック",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "colors": {
         "beige|122": {
