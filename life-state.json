@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -452,7 +452,7 @@
         },
         "symphony white free / free": {
           "label": "symphony white FREE / FREE",
-          "available": false
+          "available": true
         },
         "symphony charcoal free / free": {
           "label": "symphony charcoal FREE / FREE",
