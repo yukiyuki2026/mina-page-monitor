@@ -1895,7 +1895,7 @@
     "AEA7864_98": {
       "productId": "AEA7864_98",
       "productName": "tambourineブランケット",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
