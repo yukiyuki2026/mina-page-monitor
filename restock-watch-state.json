@@ -1,9 +1,9 @@
 {
   "initialized": true,
-  "previousStatus": "soldout",
+  "previousStatus": "unknown",
   "beforeSnapshotSaved": true,
   "afterSnapshotSaved": false,
   "firstCheckedAt": "2026/11/22 20:48:33",
-  "lastCheckedAt": "2026/12/08 05:08:45",
+  "lastCheckedAt": "2026/12/08 06:03:19",
   "restockedAt": ""
 }
