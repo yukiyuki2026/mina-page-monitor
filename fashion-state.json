@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 20,
+  "detailCursor": 30,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -2860,9 +2860,9 @@
           "label": "6 / 4 / beige",
           "available": true
         },
-        "22 / 2 / moss green": {
-          "label": "22 / 2 / moss green",
-          "available": true
+        "moss green / s / m": {
+          "label": "moss green / S / M",
+          "available": false
         },
         "22 / 3 / moss green": {
           "label": "22 / 3 / moss green",
