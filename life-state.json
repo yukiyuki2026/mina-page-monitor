@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -1891,7 +1891,7 @@
     "AEA7864_98": {
       "productId": "AEA7864_98",
       "productName": "tambourineブランケット",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -1944,7 +1944,7 @@
         },
         "blue green xs s l / l": {
           "label": "blue green XS S L / L",
-          "available": false
+          "available": true
         },
         "scarlet xs s l / xs": {
           "label": "scarlet XS S L / XS",
