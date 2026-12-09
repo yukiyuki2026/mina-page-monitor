@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -42,7 +42,7 @@
     "EV1975A": {
       "productId": "EV1975A",
       "productName": "AURORA湯たんぽ＜LAPUAN KANKURIT＞",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -3201,7 +3201,7 @@
     "EV1596A": {
       "productId": "EV1596A",
       "productName": "KESÄKUKKAマルチクロス＜LAPUAN KANKURIT＞",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
