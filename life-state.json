@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 30,
+  "detailCursor": 40,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -1698,6 +1698,10 @@
           "label": "1",
           "available": true
         },
+        "2": {
+          "label": "2",
+          "available": true
+        },
         "yellow mix xs s l / xs": {
           "label": "yellow mix XS S L / XS",
           "available": false
@@ -1730,8 +1734,8 @@
           "label": "pink mix XS S L / L",
           "available": false
         },
-        "選択肢10": {
-          "label": "選択肢10",
+        "選択肢11": {
+          "label": "選択肢11",
           "available": false
         }
       },
@@ -1863,7 +1867,7 @@
         },
         "gray s l / l": {
           "label": "gray S L / L",
-          "available": false
+          "available": true
         },
         "black s l / s": {
           "label": "black S L / S",
