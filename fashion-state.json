@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -343,9 +343,9 @@
           "label": "32 / 38 / navy",
           "available": true
         },
-        "navy / 36 / 38": {
-          "label": "navy / 36 / 38",
-          "available": false
+        "32 / 40 / navy": {
+          "label": "32 / 40 / navy",
+          "available": true
         },
         "60 / 36 / gray": {
           "label": "60 / 36 / gray",
@@ -493,6 +493,10 @@
         "navy / 36 / 38": {
           "label": "navy / 36 / 38",
           "available": false
+        },
+        "32 / 38 / navy": {
+          "label": "32 / 38 / navy",
+          "available": true
         },
         "32 / 40 / navy": {
           "label": "32 / 40 / navy",
@@ -816,7 +820,7 @@
     "AEA9538": {
       "productId": "AEA9538",
       "productName": "tambourineエッグバッグ2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -827,9 +831,9 @@
           "label": "pink beige / FREE",
           "available": false
         },
-        "navy / free": {
-          "label": "navy / FREE",
-          "available": false
+        "32 / 0 / navy": {
+          "label": "32 / 0 / navy",
+          "available": true
         },
         "blue green / free": {
           "label": "blue green / FREE",
@@ -5031,7 +5035,7 @@
     "DN4651": {
       "productId": "DN4651",
       "productName": "fêteロールアップデニム",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -5046,9 +5050,21 @@
           "label": "gray / 34 / 36",
           "available": false
         },
+        "98 / 34 / black": {
+          "label": "98 / 34 / black",
+          "available": true
+        },
         "black / 34 / 36": {
           "label": "black / 34 / 36",
           "available": false
+        },
+        "98 / 38 / black": {
+          "label": "98 / 38 / black",
+          "available": true
+        },
+        "98 / 40 / black": {
+          "label": "98 / 40 / black",
+          "available": true
         },
         "選択肢14": {
           "label": "選択肢14",
@@ -5434,10 +5450,6 @@
         "light blue / s / m": {
           "label": "light blue / S / M",
           "available": false
-        },
-        "31 / 3 / light blue": {
-          "label": "31 / 3 / light blue",
-          "available": true
         },
         "31 / 4 / light blue": {
           "label": "31 / 4 / light blue",
