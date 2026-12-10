@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -812,7 +812,7 @@
     "AEA9538": {
       "productId": "AEA9538",
       "productName": "tambourineエッグバッグ2026-27 a/w",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -823,9 +823,9 @@
           "label": "pink beige / FREE",
           "available": false
         },
-        "32 / 0 / navy": {
-          "label": "32 / 0 / navy",
-          "available": true
+        "navy / free": {
+          "label": "navy / FREE",
+          "available": false
         },
         "blue green / free": {
           "label": "blue green / FREE",
@@ -1155,20 +1155,16 @@
           "label": "1",
           "available": true
         },
-        "2": {
-          "label": "2",
-          "available": true
-        },
-        "32 / 2 / navy": {
-          "label": "32 / 2 / navy",
-          "available": true
+        "navy / s": {
+          "label": "navy / S",
+          "available": false
         },
         "blue gray / s": {
           "label": "blue gray / S",
           "available": false
         },
-        "選択肢5": {
-          "label": "選択肢5",
+        "選択肢4": {
+          "label": "選択肢4",
           "available": false
         }
       },
