@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -2593,6 +2593,10 @@
           "label": "2",
           "available": true
         },
+        "3": {
+          "label": "3",
+          "available": true
+        },
         "6 / 0 / beige": {
           "label": "6 / 0 / beige",
           "available": true
@@ -2605,8 +2609,8 @@
           "label": "32 / 0 / navy",
           "available": true
         },
-        "選択肢6": {
-          "label": "選択肢6",
+        "選択肢7": {
+          "label": "選択肢7",
           "available": false
         }
       },
@@ -2795,6 +2799,10 @@
           "label": "9",
           "available": true
         },
+        "10": {
+          "label": "10",
+          "available": true
+        },
         "6 / beige / 60": {
           "label": "6 / beige / 60",
           "available": true
@@ -2807,8 +2815,8 @@
           "label": "10 / 6 / yellow",
           "available": true
         },
-        "選択肢13": {
-          "label": "選択肢13",
+        "選択肢14": {
+          "label": "選択肢14",
           "available": false
         }
       },
@@ -2840,6 +2848,10 @@
           "label": "5",
           "available": true
         },
+        "6": {
+          "label": "6",
+          "available": true
+        },
         "6 / beige / 60": {
           "label": "6 / beige / 60",
           "available": true
@@ -2852,8 +2864,8 @@
           "label": "10 / 6 / yellow",
           "available": true
         },
-        "選択肢9": {
-          "label": "選択肢9",
+        "選択肢10": {
+          "label": "選択肢10",
           "available": false
         }
       },
