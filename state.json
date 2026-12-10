@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -773,7 +773,7 @@
         "navy|118": {
           "color": "navy",
           "width": "118",
-          "available": false
+          "available": true
         }
       },
       "colorsInitialized": true
