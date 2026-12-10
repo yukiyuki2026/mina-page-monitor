@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -4718,10 +4718,6 @@
           "label": "8",
           "available": true
         },
-        "9": {
-          "label": "9",
-          "available": true
-        },
         "run run run blue free / free": {
           "label": "run run run blue FREE / FREE",
           "available": false
@@ -4778,8 +4774,8 @@
           "label": "hütte black FREE / FREE",
           "available": true
         },
-        "選択肢24": {
-          "label": "選択肢24",
+        "選択肢23": {
+          "label": "選択肢23",
           "available": false
         }
       },
