@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -643,7 +643,7 @@
         },
         "rosy pink l / l": {
           "label": "rosy pink L / L",
-          "available": true
+          "available": false
         },
         "papurikko black l / l": {
           "label": "papurikko black L / L",
@@ -5104,21 +5104,13 @@
           "label": "4",
           "available": true
         },
-        "5": {
-          "label": "5",
-          "available": true
-        },
-        "6": {
-          "label": "6",
-          "available": true
-        },
         "light blue s m / s": {
           "label": "light blue S M / S",
           "available": true
         },
         "light blue s m / m": {
           "label": "light blue S M / M",
-          "available": false
+          "available": true
         },
         "pink s m / s": {
           "label": "pink S M / S",
@@ -5128,8 +5120,8 @@
           "label": "pink S M / M",
           "available": false
         },
-        "選択肢11": {
-          "label": "選択肢11",
+        "選択肢9": {
+          "label": "選択肢9",
           "available": false
         }
       },
