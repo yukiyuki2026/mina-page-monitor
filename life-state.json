@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -214,7 +214,7 @@
         },
         "rosy pink free / free": {
           "label": "rosy pink FREE / FREE",
-          "available": true
+          "available": false
         },
         "one day white free / free": {
           "label": "one day white FREE / FREE",
