@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -202,7 +202,7 @@
         },
         "swing yellow free / free": {
           "label": "swing yellow FREE / FREE",
-          "available": true
+          "available": false
         },
         "imagine blue free / free": {
           "label": "imagine blue FREE / FREE",
