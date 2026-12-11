@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -983,31 +983,10 @@
     },
     "FC0577BWMN": {
       "productId": "FC0577BWMN",
-      "productName": "mermaidファブリック",
+      "productName": "mermaid ファブリック",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "colors": {
-        "white|112": {
-          "color": "white",
-          "width": "112",
-          "available": true
-        },
-        "mustard|112": {
-          "color": "mustard",
-          "width": "112",
-          "available": true
-        },
-        "blue|112": {
-          "color": "blue",
-          "width": "112",
-          "available": true
-        },
-        "navy|112": {
-          "color": "navy",
-          "width": "112",
-          "available": true
-        }
-      },
+      "colors": {},
       "colorsInitialized": true
     },
     "FC0570PBPB": {
