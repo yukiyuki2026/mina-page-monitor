@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -703,10 +703,21 @@
     },
     "FC0580": {
       "productId": "FC0580",
-      "productName": "one day ファブリック",
+      "productName": "one dayファブリック",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "colors": {},
+      "colors": {
+        "beige|153": {
+          "color": "beige",
+          "width": "153",
+          "available": true
+        },
+        "light green|153": {
+          "color": "light green",
+          "width": "153",
+          "available": true
+        }
+      },
       "colorsInitialized": true
     },
     "FC0593YGB": {
