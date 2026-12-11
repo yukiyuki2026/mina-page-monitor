@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 50,
+  "detailCursor": 60,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -2481,6 +2481,30 @@
           "color": "charcoal",
           "width": "153.5",
           "available": false
+        }
+      },
+      "colorsInitialized": true
+    },
+    "FC0613_Pre": {
+      "productId": "FC0613_Pre",
+      "productName": "forest tileファブリックPreorder",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "colors": {
+        "dark green|147": {
+          "color": "dark green",
+          "width": "147",
+          "available": false
+        },
+        "brown|147": {
+          "color": "brown",
+          "width": "147",
+          "available": true
+        },
+        "charcoal|147": {
+          "color": "charcoal",
+          "width": "147",
+          "available": true
         }
       },
       "colorsInitialized": true
