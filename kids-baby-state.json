@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 30,
+  "detailCursor": 40,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -6006,43 +6006,10 @@
     },
     "AEA7430PS": {
       "productId": "AEA7430PS",
-      "productName": "リフレクターチャーム＜こども ビームス＞",
+      "productName": "リフレクターチャーム",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "variations": {
-        "1": {
-          "label": "1",
-          "available": true
-        },
-        "jellybeans mix / free": {
-          "label": "jellybeans mix / FREE",
-          "available": false
-        },
-        "minamo light mix / free": {
-          "label": "minamo light mix / FREE",
-          "available": false
-        },
-        "light mist blue / free": {
-          "label": "light mist blue / FREE",
-          "available": false
-        },
-        "blumen navy / free": {
-          "label": "blumen navy / FREE",
-          "available": false
-        },
-        "forest card pink / free": {
-          "label": "forest card pink / FREE",
-          "available": false
-        },
-        "petal flame navy / free": {
-          "label": "petal flame navy / FREE",
-          "available": false
-        },
-        "選択肢8": {
-          "label": "選択肢8",
-          "available": false
-        }
-      },
+      "variations": {},
       "variationsInitialized": true
     },
     "AEA7429P": {
