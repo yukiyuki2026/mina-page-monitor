@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -643,7 +643,7 @@
         },
         "run run run blue l / l": {
           "label": "run run run blue L / L",
-          "available": false
+          "available": true
         },
         "bird mix l / l": {
           "label": "bird mix L / L",
@@ -651,7 +651,7 @@
         },
         "rosy pink l / l": {
           "label": "rosy pink L / L",
-          "available": false
+          "available": true
         },
         "papurikko black l / l": {
           "label": "papurikko black L / L",
@@ -732,7 +732,7 @@
         },
         "run run run navy s l / s": {
           "label": "run run run navy S L / S",
-          "available": false
+          "available": true
         },
         "run run run navy s l / l": {
           "label": "run run run navy S L / L",
