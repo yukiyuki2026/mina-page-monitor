@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -594,9 +594,17 @@
           "label": "1",
           "available": true
         },
+        "25 / 36 / khaki": {
+          "label": "25 / 36 / khaki",
+          "available": true
+        },
         "khaki / 36 / 38": {
           "label": "khaki / 36 / 38",
           "available": false
+        },
+        "32 / 36 / navy": {
+          "label": "32 / 36 / navy",
+          "available": true
         },
         "navy / 36 / 38": {
           "label": "navy / 36 / 38",
@@ -1286,9 +1294,9 @@
           "label": "beige / 36 / 38",
           "available": false
         },
-        "navy / 36 / 38": {
-          "label": "navy / 36 / 38",
-          "available": false
+        "32 / 36 / navy": {
+          "label": "32 / 36 / navy",
+          "available": true
         },
         "32 / 38 / navy": {
           "label": "32 / 38 / navy",
