@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -145,7 +145,7 @@
     "HN0082": {
       "productId": "HN0082",
       "productName": "STRIPE SQUARE SCARF＜hikaru noguchi＞",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -5622,9 +5622,9 @@
           "label": "32 / 2 / navy",
           "available": true
         },
-        "blue green / s": {
-          "label": "blue green / S",
-          "available": false
+        "68 / 2 / blue green": {
+          "label": "68 / 2 / blue green",
+          "available": true
         },
         "選択肢14": {
           "label": "選択肢14",
@@ -5632,6 +5632,14 @@
         }
       },
       "variationsInitialized": true
+    },
+    "AEA9502": {
+      "productId": "AEA9502",
+      "productName": "tambourineretki",
+      "isSoldOut": true,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
     }
   }
 }
