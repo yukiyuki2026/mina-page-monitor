@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -3819,10 +3819,6 @@
           "label": "5",
           "available": true
         },
-        "6": {
-          "label": "6",
-          "available": true
-        },
         "6 / 70 / beige": {
           "label": "6 / 70 / beige",
           "available": true
@@ -3831,8 +3827,8 @@
           "label": "navy / 22-24CM",
           "available": false
         },
-        "選択肢9": {
-          "label": "選択肢9",
+        "選択肢8": {
+          "label": "選択肢8",
           "available": false
         }
       },
