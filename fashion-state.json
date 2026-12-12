@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -1533,6 +1533,10 @@
         },
         "8 / 8a / ecru": {
           "label": "8 / 8A / ecru",
+          "available": true
+        },
+        "32 / 83 / navy": {
+          "label": "32 / 83 / navy",
           "available": true
         },
         "navy / 36-38 / 40-42": {
