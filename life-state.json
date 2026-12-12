@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -165,7 +165,7 @@
         },
         "run run run blue free / free": {
           "label": "run run run blue FREE / FREE",
-          "available": false
+          "available": true
         },
         "symphony white free / free": {
           "label": "symphony white FREE / FREE",
@@ -456,7 +456,7 @@
         },
         "symphony white free / free": {
           "label": "symphony white FREE / FREE",
-          "available": false
+          "available": true
         },
         "symphony charcoal free / free": {
           "label": "symphony charcoal FREE / FREE",
@@ -570,7 +570,7 @@
         },
         "run run run blue free / free": {
           "label": "run run run blue FREE / FREE",
-          "available": false
+          "available": true
         },
         "musica pink beige free / free": {
           "label": "musica pink beige FREE / FREE",
