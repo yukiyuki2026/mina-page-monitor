@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 30,
+  "detailCursor": 40,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -1588,10 +1588,21 @@
     },
     "FC0533": {
       "productId": "FC0533",
-      "productName": "after rain ファブリック",
+      "productName": "after rainファブリック",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "colors": {},
+      "colors": {
+        "light blue|149": {
+          "color": "light blue",
+          "width": "149",
+          "available": false
+        },
+        "light pink|149": {
+          "color": "light pink",
+          "width": "149",
+          "available": true
+        }
+      },
       "colorsInitialized": true
     },
     "FC0534ANMN": {
