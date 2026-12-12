@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 20,
+  "detailCursor": 30,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -1230,7 +1230,7 @@
     "AEA5481S": {
       "productId": "AEA5481S",
       "productName": "rosyスカート",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -2756,9 +2756,9 @@
           "label": "0 / 2 / white",
           "available": true
         },
-        "white / s / m": {
-          "label": "white / S / M",
-          "available": false
+        "0 / 3 / white": {
+          "label": "0 / 3 / white",
+          "available": true
         },
         "0 / 4 / white": {
           "label": "0 / 4 / white",
@@ -2776,9 +2776,9 @@
           "label": "6 / 4 / beige",
           "available": true
         },
-        "moss green / s / m": {
-          "label": "moss green / S / M",
-          "available": false
+        "22 / 2 / moss green": {
+          "label": "22 / 2 / moss green",
+          "available": true
         },
         "22 / 3 / moss green": {
           "label": "22 / 3 / moss green",
@@ -2808,9 +2808,9 @@
           "label": "98 / 2 / black",
           "available": true
         },
-        "black / s / m": {
-          "label": "black / S / M",
-          "available": false
+        "98 / 3 / black": {
+          "label": "98 / 3 / black",
+          "available": true
         },
         "98 / 4 / black": {
           "label": "98 / 4 / black",
@@ -5677,6 +5677,14 @@
       "productId": "AEA9502",
       "productName": "tambourineretki",
       "isSoldOut": true,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
+    },
+    "AEA7013WS": {
+      "productId": "AEA7013WS",
+      "productName": "tambourineお散歩バッグ",
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {},
       "variationsInitialized": false
