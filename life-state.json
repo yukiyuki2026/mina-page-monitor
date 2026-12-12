@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 30,
+  "detailCursor": 40,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -42,16 +42,24 @@
     "EV1975A": {
       "productId": "EV1975A",
       "productName": "AURORA湯たんぽ＜LAPUAN KANKURIT＞",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
         "orange free / free": {
           "label": "orange FREE / FREE",
-          "available": false
+          "available": true
         },
         "light blue free / free": {
           "label": "light blue FREE / FREE",
@@ -63,10 +71,10 @@
         },
         "gray free / free": {
           "label": "gray FREE / FREE",
-          "available": false
+          "available": true
         },
-        "選択肢6": {
-          "label": "選択肢6",
+        "選択肢8": {
+          "label": "選択肢8",
           "available": false
         }
       },
@@ -764,7 +772,7 @@
     "PI0854_09": {
       "productId": "PI0854_09",
       "productName": "planetオーナメント",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -1847,7 +1855,7 @@
         },
         "navy s l / s": {
           "label": "navy S L / S",
-          "available": true
+          "available": false
         },
         "navy s l / l": {
           "label": "navy S L / L",
@@ -4352,7 +4360,7 @@
     "ADA7737": {
       "productId": "ADA7737",
       "productName": "chessブランケット",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
