@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -289,10 +289,6 @@
         "dark mix / s / m": {
           "label": "dark mix / S / M",
           "available": false
-        },
-        "73 / 3 / dark mix": {
-          "label": "73 / 3 / dark mix",
-          "available": true
         },
         "選択肢15": {
           "label": "選択肢15",
