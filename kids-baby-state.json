@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -6057,6 +6057,14 @@
         }
       },
       "variationsInitialized": true
+    },
+    "AEA7389P": {
+      "productId": "AEA7389P",
+      "productName": "tambourineバッグ",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
     }
   }
 }
