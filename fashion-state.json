@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 20,
+  "detailCursor": 30,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -3738,10 +3738,63 @@
     },
     "AEA4679S": {
       "productId": "AEA4679S",
-      "productName": "glanz パンツ",
+      "productName": "glanzパンツ",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {},
+      "variations": {
+        "1": {
+          "label": "1",
+          "available": true
+        },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "22 / 36 / moss green": {
+          "label": "22 / 36 / moss green",
+          "available": true
+        },
+        "22 / 38 / moss green": {
+          "label": "22 / 38 / moss green",
+          "available": true
+        },
+        "22 / 40 / moss green": {
+          "label": "22 / 40 / moss green",
+          "available": true
+        },
+        "32 / 36 / navy": {
+          "label": "32 / 36 / navy",
+          "available": true
+        },
+        "32 / 38 / navy": {
+          "label": "32 / 38 / navy",
+          "available": true
+        },
+        "32 / 40 / navy": {
+          "label": "32 / 40 / navy",
+          "available": true
+        },
+        "61 / 36 / light gray": {
+          "label": "61 / 36 / light gray",
+          "available": true
+        },
+        "61 / 38 / light gray": {
+          "label": "61 / 38 / light gray",
+          "available": true
+        },
+        "61 / 40 / light gray": {
+          "label": "61 / 40 / light gray",
+          "available": true
+        },
+        "選択肢13": {
+          "label": "選択肢13",
+          "available": false
+        }
+      },
       "variationsInitialized": true
     },
     "EV2112": {
