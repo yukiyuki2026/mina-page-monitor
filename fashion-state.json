@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -575,7 +575,7 @@
     "AEA2469S": {
       "productId": "AEA2469S",
       "productName": "rosyベスト",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -1222,11 +1222,15 @@
     "AEA5481S": {
       "productId": "AEA5481S",
       "productName": "rosyスカート",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
+          "available": true
+        },
+        "20 / 36 / green": {
+          "label": "20 / 36 / green",
           "available": true
         },
         "green / 36 / 38": {
@@ -1240,6 +1244,10 @@
         "brown / 36 / 38": {
           "label": "brown / 36 / 38",
           "available": false
+        },
+        "50 / 38 / brown": {
+          "label": "50 / 38 / brown",
+          "available": true
         },
         "選択肢11": {
           "label": "選択肢11",
