@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -651,7 +651,7 @@
         },
         "rosy pink l / l": {
           "label": "rosy pink L / L",
-          "available": true
+          "available": false
         },
         "papurikko black l / l": {
           "label": "papurikko black L / L",
