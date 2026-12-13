@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 20,
+  "detailCursor": 30,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -2596,7 +2596,7 @@
     "TL1007_08": {
       "productId": "TL1007_08",
       "productName": "soda waterタオル",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
