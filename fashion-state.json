@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -2804,36 +2804,7 @@
       "productName": "iloブルゾン2026-27 a/w HERITAGE",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {
-        "1": {
-          "label": "1",
-          "available": true
-        },
-        "2": {
-          "label": "2",
-          "available": true
-        },
-        "32 / 36 / navy": {
-          "label": "32 / 36 / navy",
-          "available": true
-        },
-        "32 / 38 / navy": {
-          "label": "32 / 38 / navy",
-          "available": true
-        },
-        "32 / 40 / navy": {
-          "label": "32 / 40 / navy",
-          "available": true
-        },
-        "blue gray / 36 / 38": {
-          "label": "blue gray / 36 / 38",
-          "available": false
-        },
-        "選択肢9": {
-          "label": "選択肢9",
-          "available": false
-        }
-      },
+      "variations": {},
       "variationsInitialized": true
     },
     "AEA7877": {
