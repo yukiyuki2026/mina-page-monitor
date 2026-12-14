@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -70,9 +70,9 @@
           "label": "1",
           "available": true
         },
-        "10 / 0 / yellow": {
-          "label": "10 / 0 / yellow",
-          "available": true
+        "yellow / free": {
+          "label": "yellow / FREE",
+          "available": false
         },
         "moss green / free": {
           "label": "moss green / FREE",
