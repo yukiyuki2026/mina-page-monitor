@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -1694,7 +1694,7 @@
     "FC0510": {
       "productId": "FC0510",
       "productName": "pepper + light berryファブリック",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "colors": {
         "blue|112": {
