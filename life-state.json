@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -643,7 +643,7 @@
         },
         "run run run blue l / l": {
           "label": "run run run blue L / L",
-          "available": true
+          "available": false
         },
         "bird mix l / l": {
           "label": "bird mix L / L",
