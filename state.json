@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -314,7 +314,7 @@
         "natural white|155": {
           "color": "natural white",
           "width": "155",
-          "available": true
+          "available": false
         },
         "light beige|155": {
           "color": "light beige",
