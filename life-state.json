@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -3242,7 +3242,7 @@
     "TW0150A": {
       "productId": "TW0150A",
       "productName": "run run runプレート",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
