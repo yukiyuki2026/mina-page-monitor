@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -2321,7 +2321,7 @@
     "AEA1475": {
       "productId": "AEA1475",
       "productName": "tambourineブラウス2026-27 a/w",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -2331,10 +2331,6 @@
         "white / 36 / 38": {
           "label": "white / 36 / 38",
           "available": false
-        },
-        "0 / 38 / white": {
-          "label": "0 / 38 / white",
-          "available": true
         },
         "light pink / 36 / 38": {
           "label": "light pink / 36 / 38",
@@ -3542,9 +3538,9 @@
           "label": "7 / 38 / ivory",
           "available": true
         },
-        "7 / 40 / ivory": {
-          "label": "7 / 40 / ivory",
-          "available": true
+        "ivory / 36 / 38": {
+          "label": "ivory / 36 / 38",
+          "available": false
         },
         "20 / 36 / green": {
           "label": "20 / 36 / green",
