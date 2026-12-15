@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -442,14 +442,6 @@
           "label": "2",
           "available": true
         },
-        "3": {
-          "label": "3",
-          "available": true
-        },
-        "4": {
-          "label": "4",
-          "available": true
-        },
         "symphony white free / free": {
           "label": "symphony white FREE / FREE",
           "available": false
@@ -458,8 +450,8 @@
           "label": "symphony charcoal FREE / FREE",
           "available": true
         },
-        "選択肢7": {
-          "label": "選択肢7",
+        "選択肢5": {
+          "label": "選択肢5",
           "available": false
         }
       },
