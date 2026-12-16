@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 20,
+  "detailCursor": 30,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -1791,7 +1791,7 @@
         "green mix|140": {
           "color": "green mix",
           "width": "140",
-          "available": true
+          "available": false
         },
         "blue mix|140": {
           "color": "blue mix",
