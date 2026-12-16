@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 20,
+  "detailCursor": 30,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -2214,18 +2214,7 @@
       "productName": "singing merrilyファブリック",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "colors": {
-        "yellow mix|144": {
-          "color": "yellow mix",
-          "width": "144",
-          "available": true
-        },
-        "green mix|144": {
-          "color": "green mix",
-          "width": "144",
-          "available": true
-        }
-      },
+      "colors": {},
       "colorsInitialized": true
     },
     "FC0463": {
