@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -5922,16 +5922,16 @@
     "BC7003P": {
       "productId": "BC7003P",
       "productName": "tambourinememento bag2026-27 a/w",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "32 / 0 / navy": {
-          "label": "32 / 0 / navy",
-          "available": true
+        "navy / free": {
+          "label": "navy / FREE",
+          "available": false
         },
         "gray / free": {
           "label": "gray / FREE",
