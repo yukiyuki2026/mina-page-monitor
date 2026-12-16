@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -521,7 +521,7 @@
         },
         "tambourine dark navy l / l": {
           "label": "tambourine dark navy L / L",
-          "available": true
+          "available": false
         },
         "surplus pink s / s": {
           "label": "surplus pink S / S",
