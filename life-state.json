@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -2508,7 +2508,7 @@
         },
         "beige xxs xs s m / s": {
           "label": "beige XXS XS S M / S",
-          "available": true
+          "available": false
         },
         "beige xxs xs s m / m": {
           "label": "beige XXS XS S M / M",
