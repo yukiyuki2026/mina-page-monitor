@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -536,7 +536,7 @@
     "FC0597LGB": {
       "productId": "FC0597LGB",
       "productName": "loloファブリック",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "colors": {
         "green|152": {
