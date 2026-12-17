@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 50,
+  "detailCursor": 60,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -1289,6 +1289,10 @@
           "label": "30 / 16 / blue",
           "available": true
         },
+        "30 / 17 / blue": {
+          "label": "30 / 17 / blue",
+          "available": true
+        },
         "blue / 90 / 100": {
           "label": "blue / 90 / 100",
           "available": false
@@ -1415,6 +1419,10 @@
           "label": "blue / 90 / 100",
           "available": false
         },
+        "30 / 11 / blue": {
+          "label": "30 / 11 / blue",
+          "available": true
+        },
         "30 / 12 / blue": {
           "label": "30 / 12 / blue",
           "available": true
@@ -1431,9 +1439,13 @@
           "label": "30 / 17 / blue",
           "available": true
         },
-        "pink / 90 / 100": {
-          "label": "pink / 90 / 100",
-          "available": false
+        "30 / 160 / blue": {
+          "label": "30 / 160 / blue",
+          "available": true
+        },
+        "41 / 9 / pink": {
+          "label": "41 / 9 / pink",
+          "available": true
         },
         "41 / 10 / pink": {
           "label": "41 / 10 / pink",
@@ -1446,6 +1458,10 @@
         "41 / 12 / pink": {
           "label": "41 / 12 / pink",
           "available": true
+        },
+        "pink / 90 / 100": {
+          "label": "pink / 90 / 100",
+          "available": false
         },
         "41 / 16 / pink": {
           "label": "41 / 16 / pink",
@@ -2001,6 +2017,10 @@
           "label": "yellow / 70 / 80",
           "available": false
         },
+        "32 / 7 / navy": {
+          "label": "32 / 7 / navy",
+          "available": true
+        },
         "navy / 70 / 80": {
           "label": "navy / 70 / 80",
           "available": false
@@ -2127,13 +2147,17 @@
           "label": "8 / 10 / ecru",
           "available": true
         },
-        "ecru / 90 / 100": {
-          "label": "ecru / 90 / 100",
-          "available": false
+        "8 / 11 / ecru": {
+          "label": "8 / 11 / ecru",
+          "available": true
         },
         "8 / 12 / ecru": {
           "label": "8 / 12 / ecru",
           "available": true
+        },
+        "ecru / 90 / 100": {
+          "label": "ecru / 90 / 100",
+          "available": false
         },
         "8 / 16 / ecru": {
           "label": "8 / 16 / ecru",
@@ -2221,6 +2245,10 @@
         },
         "61 / 13 / light gray": {
           "label": "61 / 13 / light gray",
+          "available": true
+        },
+        "61 / 16 / light gray": {
+          "label": "61 / 16 / light gray",
           "available": true
         },
         "light gray / 90 / 100": {
@@ -2313,6 +2341,10 @@
           "label": "3",
           "available": true
         },
+        "8 / 7 / ecru": {
+          "label": "8 / 7 / ecru",
+          "available": true
+        },
         "ecru / 70 / 80": {
           "label": "ecru / 70 / 80",
           "available": false
@@ -2332,6 +2364,10 @@
         "light gray / 70 / 80": {
           "label": "light gray / 70 / 80",
           "available": false
+        },
+        "61 / 8 / light gray": {
+          "label": "61 / 8 / light gray",
+          "available": true
         },
         "選択肢12": {
           "label": "選択肢12",
@@ -2528,6 +2564,10 @@
           "label": "navy / 90 / 100",
           "available": false
         },
+        "32 / 13 / navy": {
+          "label": "32 / 13 / navy",
+          "available": true
+        },
         "32 / 16 / navy": {
           "label": "32 / 16 / navy",
           "available": true
@@ -2548,13 +2588,17 @@
           "label": "59 / 12 / green gray",
           "available": true
         },
-        "green gray / 90 / 100": {
-          "label": "green gray / 90 / 100",
-          "available": false
+        "59 / 13 / green gray": {
+          "label": "59 / 13 / green gray",
+          "available": true
         },
         "59 / 16 / green gray": {
           "label": "59 / 16 / green gray",
           "available": true
+        },
+        "green gray / 90 / 100": {
+          "label": "green gray / 90 / 100",
+          "available": false
         },
         "選択肢35": {
           "label": "選択肢35",
@@ -2630,9 +2674,9 @@
           "label": "8 / 11 / ecru",
           "available": true
         },
-        "ecru / 90 / 100": {
-          "label": "ecru / 90 / 100",
-          "available": false
+        "8 / 12 / ecru": {
+          "label": "8 / 12 / ecru",
+          "available": true
         },
         "8 / 13 / ecru": {
           "label": "8 / 13 / ecru",
@@ -2641,6 +2685,10 @@
         "8 / 16 / ecru": {
           "label": "8 / 16 / ecru",
           "available": true
+        },
+        "ecru / 90 / 100": {
+          "label": "ecru / 90 / 100",
+          "available": false
         },
         "10 / 9 / yellow": {
           "label": "10 / 9 / yellow",
@@ -2861,9 +2909,9 @@
           "label": "20 / 8 / green",
           "available": true
         },
-        "navy / 70 / 80": {
-          "label": "navy / 70 / 80",
-          "available": false
+        "32 / 7 / navy": {
+          "label": "32 / 7 / navy",
+          "available": true
         },
         "32 / 8 / navy": {
           "label": "32 / 8 / navy",
@@ -2872,6 +2920,10 @@
         "pink / 70 / 80": {
           "label": "pink / 70 / 80",
           "available": false
+        },
+        "41 / 8 / pink": {
+          "label": "41 / 8 / pink",
+          "available": true
         },
         "選択肢9": {
           "label": "選択肢9",
@@ -3006,6 +3058,10 @@
         "pink / 90 / 100": {
           "label": "pink / 90 / 100",
           "available": false
+        },
+        "41 / 12 / pink": {
+          "label": "41 / 12 / pink",
+          "available": true
         },
         "41 / 16 / pink": {
           "label": "41 / 16 / pink",
