@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 20,
+  "detailCursor": 30,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -5308,7 +5308,7 @@
     "AEA7030": {
       "productId": "AEA7030",
       "productName": "chouchotraveler's",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -5318,6 +5318,10 @@
         "beige / s / m": {
           "label": "beige / S / M",
           "available": false
+        },
+        "6 / 3 / beige": {
+          "label": "6 / 3 / beige",
+          "available": true
         },
         "blue / s / m": {
           "label": "blue / S / M",
