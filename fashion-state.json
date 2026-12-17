@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -3673,6 +3673,10 @@
           "label": "black / S / L",
           "available": false
         },
+        "98 / 4 / black": {
+          "label": "98 / 4 / black",
+          "available": true
+        },
         "選択肢13": {
           "label": "選択肢13",
           "available": false
@@ -5546,9 +5550,9 @@
           "label": "32 / 2 / navy",
           "available": true
         },
-        "68 / 2 / blue green": {
-          "label": "68 / 2 / blue green",
-          "available": true
+        "blue green / s": {
+          "label": "blue green / S",
+          "available": false
         },
         "選択肢14": {
           "label": "選択肢14",
