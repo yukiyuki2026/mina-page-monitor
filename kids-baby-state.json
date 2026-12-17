@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -1228,9 +1228,9 @@
           "label": "31 / 10 / light blue",
           "available": true
         },
-        "light blue / 90 / 100": {
-          "label": "light blue / 90 / 100",
-          "available": false
+        "31 / 11 / light blue": {
+          "label": "31 / 11 / light blue",
+          "available": true
         },
         "31 / 12 / light blue": {
           "label": "31 / 12 / light blue",
@@ -1242,6 +1242,10 @@
         },
         "31 / 16 / light blue": {
           "label": "31 / 16 / light blue",
+          "available": true
+        },
+        "31 / 17 / light blue": {
+          "label": "31 / 17 / light blue",
           "available": true
         },
         "選択肢18": {
@@ -1373,6 +1377,10 @@
         "light blue / 90 / 100": {
           "label": "light blue / 90 / 100",
           "available": false
+        },
+        "31 / 10 / light blue": {
+          "label": "31 / 10 / light blue",
+          "available": true
         },
         "31 / 12 / light blue": {
           "label": "31 / 12 / light blue",
