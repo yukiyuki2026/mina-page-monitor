@@ -1217,7 +1217,28 @@
       "productName": "run run runファブリック",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "colors": {},
+      "colors": {
+        "white|150": {
+          "color": "white",
+          "width": "150",
+          "available": false
+        },
+        "beige|150": {
+          "color": "beige",
+          "width": "150",
+          "available": false
+        },
+        "light blue|150": {
+          "color": "light blue",
+          "width": "150",
+          "available": false
+        },
+        "light pink|150": {
+          "color": "light pink",
+          "width": "150",
+          "available": false
+        }
+      },
       "colorsInitialized": true
     },
     "FC0561CMBD": {
