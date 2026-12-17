@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -1892,28 +1892,7 @@
       "productName": "run run runファブリック",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "colors": {
-        "white|152": {
-          "color": "white",
-          "width": "152",
-          "available": false
-        },
-        "beige|152": {
-          "color": "beige",
-          "width": "152",
-          "available": false
-        },
-        "light blue|152": {
-          "color": "light blue",
-          "width": "152",
-          "available": false
-        },
-        "light pink|152": {
-          "color": "light pink",
-          "width": "152",
-          "available": false
-        }
-      },
+      "colors": {},
       "colorsInitialized": true
     },
     "FC0479": {
@@ -2372,18 +2351,7 @@
       "productName": "Fujisansファブリック",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "colors": {
-        "blue|119": {
-          "color": "blue",
-          "width": "119",
-          "available": false
-        },
-        "gray|119": {
-          "color": "gray",
-          "width": "119",
-          "available": true
-        }
-      },
+      "colors": {},
       "colorsInitialized": true
     },
     "FC0421": {
