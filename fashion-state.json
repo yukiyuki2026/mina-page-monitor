@@ -1,11 +1,11 @@
 {
   "initialized": true,
-  "detailCursor": 50,
+  "detailCursor": 60,
   "products": {
     "HN0080": {
       "productId": "HN0080",
       "productName": "HAMAGURI SCARF＜hikaru noguchi＞",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -24,9 +24,9 @@
           "label": "pink / FREE",
           "available": false
         },
-        "gray / free": {
-          "label": "gray / FREE",
-          "available": false
+        "60 / 0 / gray": {
+          "label": "60 / 0 / gray",
+          "available": true
         },
         "選択肢6": {
           "label": "選択肢6",
@@ -141,20 +141,20 @@
     "HN0082": {
       "productId": "HN0082",
       "productName": "STRIPE SQUARE SCARF＜hikaru noguchi＞",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "orange / free": {
-          "label": "orange / FREE",
-          "available": false
+        "15 / 0 / orange": {
+          "label": "15 / 0 / orange",
+          "available": true
         },
-        "blue / free": {
-          "label": "blue / FREE",
-          "available": false
+        "30 / 0 / blue": {
+          "label": "30 / 0 / blue",
+          "available": true
         },
         "navy / free": {
           "label": "navy / FREE",
@@ -1888,9 +1888,9 @@
           "label": "0 / white / FREE",
           "available": true
         },
-        "beige / free": {
-          "label": "beige / FREE",
-          "available": false
+        "6 / 0 / beige": {
+          "label": "6 / 0 / beige",
+          "available": true
         },
         "選択肢4": {
           "label": "選択肢4",
@@ -3552,23 +3552,35 @@
     "AEA3246": {
       "productId": "AEA3246",
       "productName": "iloパフスリーブドレス2026-27 a/w HERITAGE",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
+        "2": {
+          "label": "2",
+          "available": true
+        },
         "light gray / 36 / 38": {
           "label": "light gray / 36 / 38",
           "available": false
+        },
+        "61 / 40 / light gray": {
+          "label": "61 / 40 / light gray",
+          "available": true
         },
         "black / 36 / 38": {
           "label": "black / 36 / 38",
           "available": false
         },
-        "選択肢8": {
-          "label": "選択肢8",
+        "98 / 40 / black": {
+          "label": "98 / 40 / black",
+          "available": true
+        },
+        "選択肢9": {
+          "label": "選択肢9",
           "available": false
         }
       },
@@ -5161,7 +5173,7 @@
     "AEA9547": {
       "productId": "AEA9547",
       "productName": "tambourinetoast bag2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -5172,9 +5184,9 @@
           "label": "pink beige / FREE",
           "available": false
         },
-        "navy / free": {
-          "label": "navy / FREE",
-          "available": false
+        "32 / 0 / navy": {
+          "label": "32 / 0 / navy",
+          "available": true
         },
         "blue green / free": {
           "label": "blue green / FREE",
