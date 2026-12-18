@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 50,
+  "detailCursor": 60,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -1276,7 +1276,84 @@
       "productName": "starryカットソーワンピース2026-27 a/w",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {},
+      "variations": {
+        "1": {
+          "label": "1",
+          "available": true
+        },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "30 / 9 / blue": {
+          "label": "30 / 9 / blue",
+          "available": true
+        },
+        "30 / 10 / blue": {
+          "label": "30 / 10 / blue",
+          "available": true
+        },
+        "30 / 11 / blue": {
+          "label": "30 / 11 / blue",
+          "available": true
+        },
+        "30 / 12 / blue": {
+          "label": "30 / 12 / blue",
+          "available": true
+        },
+        "30 / 13 / blue": {
+          "label": "30 / 13 / blue",
+          "available": true
+        },
+        "30 / 16 / blue": {
+          "label": "30 / 16 / blue",
+          "available": true
+        },
+        "30 / 17 / blue": {
+          "label": "30 / 17 / blue",
+          "available": true
+        },
+        "blue / 90 / 100": {
+          "label": "blue / 90 / 100",
+          "available": false
+        },
+        "41 / 9 / pink": {
+          "label": "41 / 9 / pink",
+          "available": true
+        },
+        "41 / 10 / pink": {
+          "label": "41 / 10 / pink",
+          "available": true
+        },
+        "41 / 11 / pink": {
+          "label": "41 / 11 / pink",
+          "available": true
+        },
+        "41 / 12 / pink": {
+          "label": "41 / 12 / pink",
+          "available": true
+        },
+        "41 / 13 / pink": {
+          "label": "41 / 13 / pink",
+          "available": true
+        },
+        "pink / 90 / 100": {
+          "label": "pink / 90 / 100",
+          "available": false
+        },
+        "41 / 17 / pink": {
+          "label": "41 / 17 / pink",
+          "available": true
+        },
+        "41 / 160 / pink": {
+          "label": "41 / 160 / pink",
+          "available": true
+        },
+        "選択肢19": {
+          "label": "選択肢19",
+          "available": false
+        }
+      },
       "variationsInitialized": true
     },
     "AEA8551PB": {
@@ -2288,10 +2365,6 @@
           "label": "2",
           "available": true
         },
-        "3": {
-          "label": "3",
-          "available": true
-        },
         "8 / 7 / ecru": {
           "label": "8 / 7 / ecru",
           "available": true
@@ -2304,9 +2377,9 @@
           "label": "10 / 7 / yellow",
           "available": true
         },
-        "yellow / 70 / 80": {
-          "label": "yellow / 70 / 80",
-          "available": false
+        "10 / 8 / yellow": {
+          "label": "10 / 8 / yellow",
+          "available": true
         },
         "navy / 70 / 80": {
           "label": "navy / 70 / 80",
@@ -2320,8 +2393,8 @@
           "label": "61 / 8 / light gray",
           "available": true
         },
-        "選択肢12": {
-          "label": "選択肢12",
+        "選択肢11": {
+          "label": "選択肢11",
           "available": false
         }
       },
@@ -2637,9 +2710,9 @@
           "label": "8 / 16 / ecru",
           "available": true
         },
-        "ecru / 90 / 100": {
-          "label": "ecru / 90 / 100",
-          "available": false
+        "8 / 17 / ecru": {
+          "label": "8 / 17 / ecru",
+          "available": true
         },
         "10 / 9 / yellow": {
           "label": "10 / 9 / yellow",
