@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -2089,7 +2089,33 @@
       "productName": "chouchoファブリック",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "colors": {},
+      "colors": {
+        "mint|157": {
+          "color": "mint",
+          "width": "157",
+          "available": false
+        },
+        "dark green|157": {
+          "color": "dark green",
+          "width": "157",
+          "available": false
+        },
+        "light blue|157": {
+          "color": "light blue",
+          "width": "157",
+          "available": false
+        },
+        "lavender|157": {
+          "color": "lavender",
+          "width": "157",
+          "available": false
+        },
+        "dark navy|157": {
+          "color": "dark navy",
+          "width": "157",
+          "available": false
+        }
+      },
       "colorsInitialized": true
     },
     "FC0458": {
