@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 20,
+  "detailCursor": 30,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -1605,6 +1605,10 @@
           "label": "3",
           "available": true
         },
+        "4": {
+          "label": "4",
+          "available": true
+        },
         "61 / 0 / light gray": {
           "label": "61 / 0 / light gray",
           "available": true
@@ -1613,8 +1617,8 @@
           "label": "98 / 0 / black",
           "available": true
         },
-        "選択肢6": {
-          "label": "選択肢6",
+        "選択肢7": {
+          "label": "選択肢7",
           "available": false
         }
       },
