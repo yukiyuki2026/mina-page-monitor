@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -2176,18 +2176,7 @@
       "productName": "aliveファブリック",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "colors": {
-        "mustard|150": {
-          "color": "mustard",
-          "width": "150",
-          "available": false
-        },
-        "navy|150": {
-          "color": "navy",
-          "width": "150",
-          "available": false
-        }
-      },
+      "colors": {},
       "colorsInitialized": true
     },
     "FC0461": {
