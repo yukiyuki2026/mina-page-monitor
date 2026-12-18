@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -2233,28 +2233,7 @@
       "productName": "choucho ＋ nopparaファブリック",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "colors": {
-        "green|149": {
-          "color": "green",
-          "width": "149",
-          "available": false
-        },
-        "brown|149": {
-          "color": "brown",
-          "width": "149",
-          "available": true
-        },
-        "gray|149": {
-          "color": "gray",
-          "width": "149",
-          "available": false
-        },
-        "black|149": {
-          "color": "black",
-          "width": "149",
-          "available": false
-        }
-      },
+      "colors": {},
       "colorsInitialized": true
     },
     "FC0417": {
