@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -1036,9 +1036,9 @@
           "label": "2",
           "available": true
         },
-        "mix / 100 / 120": {
-          "label": "mix / 100 / 120",
-          "available": false
+        "70 / 10 / mix": {
+          "label": "70 / 10 / mix",
+          "available": true
         },
         "70 / 12 / mix": {
           "label": "70 / 12 / mix",
@@ -1414,13 +1414,17 @@
           "label": "20 / 17 / green",
           "available": true
         },
-        "light blue / 90 / 100": {
-          "label": "light blue / 90 / 100",
-          "available": false
+        "31 / 9 / light blue": {
+          "label": "31 / 9 / light blue",
+          "available": true
         },
         "31 / 10 / light blue": {
           "label": "31 / 10 / light blue",
           "available": true
+        },
+        "light blue / 90 / 100": {
+          "label": "light blue / 90 / 100",
+          "available": false
         },
         "31 / 12 / light blue": {
           "label": "31 / 12 / light blue",
