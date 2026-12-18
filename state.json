@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -2089,33 +2089,7 @@
       "productName": "chouchoファブリック",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "colors": {
-        "mint|157": {
-          "color": "mint",
-          "width": "157",
-          "available": false
-        },
-        "dark green|157": {
-          "color": "dark green",
-          "width": "157",
-          "available": false
-        },
-        "light blue|157": {
-          "color": "light blue",
-          "width": "157",
-          "available": false
-        },
-        "lavender|157": {
-          "color": "lavender",
-          "width": "157",
-          "available": false
-        },
-        "dark navy|157": {
-          "color": "dark navy",
-          "width": "157",
-          "available": false
-        }
-      },
+      "colors": {},
       "colorsInitialized": true
     },
     "FC0458": {
@@ -2233,7 +2207,28 @@
       "productName": "choucho ＋ nopparaファブリック",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "colors": {},
+      "colors": {
+        "green|149": {
+          "color": "green",
+          "width": "149",
+          "available": false
+        },
+        "brown|149": {
+          "color": "brown",
+          "width": "149",
+          "available": true
+        },
+        "gray|149": {
+          "color": "gray",
+          "width": "149",
+          "available": false
+        },
+        "black|149": {
+          "color": "black",
+          "width": "149",
+          "available": false
+        }
+      },
       "colorsInitialized": true
     },
     "FC0417": {
