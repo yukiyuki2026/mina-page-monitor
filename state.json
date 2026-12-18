@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -2526,6 +2526,35 @@
           "color": "charcoal",
           "width": "147",
           "available": true
+        }
+      },
+      "colorsInitialized": true
+    },
+    "FC0610_Pre": {
+      "productId": "FC0610_Pre",
+      "productName": "wolf & flowerファブリックPreorder",
+      "isSoldOut": true,
+      "advanceAnnouncement": "",
+      "colors": {
+        "light yellow|149": {
+          "color": "light yellow",
+          "width": "149",
+          "available": true
+        },
+        "mustard|149": {
+          "color": "mustard",
+          "width": "149",
+          "available": false
+        },
+        "moss green|149": {
+          "color": "moss green",
+          "width": "149",
+          "available": false
+        },
+        "gray|149": {
+          "color": "gray",
+          "width": "149",
+          "available": false
         }
       },
       "colorsInitialized": true
