@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -415,9 +415,9 @@
           "label": "61 / 17 / light gray",
           "available": true
         },
-        "light gray / 110 / 120": {
-          "label": "light gray / 110 / 120",
-          "available": false
+        "61 / 160 / light gray": {
+          "label": "61 / 160 / light gray",
+          "available": true
         },
         "98 / 11 / black": {
           "label": "98 / 11 / black",
@@ -438,6 +438,10 @@
         "black / 110 / 120": {
           "label": "black / 110 / 120",
           "available": false
+        },
+        "98 / 160 / black": {
+          "label": "98 / 160 / black",
+          "available": true
         },
         "選択肢14": {
           "label": "選択肢14",
@@ -488,9 +492,9 @@
           "label": "0 / 17 / white",
           "available": true
         },
-        "white / 100 / 110": {
-          "label": "white / 100 / 110",
-          "available": false
+        "0 / 160 / white": {
+          "label": "0 / 160 / white",
+          "available": true
         },
         "27 / 10 / mint": {
           "label": "27 / 10 / mint",
@@ -577,13 +581,17 @@
           "label": "6 / 12 / beige",
           "available": true
         },
-        "beige / 100 / 110": {
-          "label": "beige / 100 / 110",
-          "available": false
+        "6 / 13 / beige": {
+          "label": "6 / 13 / beige",
+          "available": true
         },
         "6 / 16 / beige": {
           "label": "6 / 16 / beige",
           "available": true
+        },
+        "beige / 100 / 110": {
+          "label": "beige / 100 / 110",
+          "available": false
         },
         "32 / 10 / navy": {
           "label": "32 / 10 / navy",
@@ -916,10 +924,6 @@
         },
         "51 / 13 / light brown": {
           "label": "51 / 13 / light brown",
-          "available": true
-        },
-        "51 / 16 / light brown": {
-          "label": "51 / 16 / light brown",
           "available": true
         },
         "選択肢19": {
