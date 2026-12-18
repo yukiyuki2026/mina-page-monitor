@@ -1,11 +1,11 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
       "productName": "tambourineunelma bag2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -16,9 +16,9 @@
           "label": "navy / FREE",
           "available": false
         },
-        "light brown / free": {
-          "label": "light brown / FREE",
-          "available": false
+        "51 / 0 / light brown": {
+          "label": "51 / 0 / light brown",
+          "available": true
         },
         "選択肢4": {
           "label": "選択肢4",
@@ -96,19 +96,23 @@
     "AEA7459PS": {
       "productId": "AEA7459PS",
       "productName": "ribbon stickサコッシュ",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "red / free": {
-          "label": "red / FREE",
-          "available": false
+        "2": {
+          "label": "2",
+          "available": true
         },
-        "選択肢3": {
-          "label": "選択肢3",
+        "40 / 0 / red": {
+          "label": "40 / 0 / red",
+          "available": true
+        },
+        "選択肢4": {
+          "label": "選択肢4",
           "available": false
         }
       },
@@ -1373,6 +1377,10 @@
         "green / 90 / 100": {
           "label": "green / 90 / 100",
           "available": false
+        },
+        "20 / 11 / green": {
+          "label": "20 / 11 / green",
+          "available": true
         },
         "20 / 12 / green": {
           "label": "20 / 12 / green",
@@ -6014,23 +6022,27 @@
     "BC7003P": {
       "productId": "BC7003P",
       "productName": "tambourinememento bag2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "navy / free": {
-          "label": "navy / FREE",
-          "available": false
+        "2": {
+          "label": "2",
+          "available": true
         },
-        "gray / free": {
-          "label": "gray / FREE",
-          "available": false
+        "32 / 0 / navy": {
+          "label": "32 / 0 / navy",
+          "available": true
         },
-        "選択肢4": {
-          "label": "選択肢4",
+        "60 / 0 / gray": {
+          "label": "60 / 0 / gray",
+          "available": true
+        },
+        "選択肢5": {
+          "label": "選択肢5",
           "available": false
         }
       },
