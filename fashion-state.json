@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -5915,11 +5915,32 @@
     },
     "AEA8121": {
       "productId": "AEA8121",
-      "productName": "wind landニットカーディガン",
+      "productName": "wind landニットカーディガン2026-27 a/w HERITAGE",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {},
-      "variationsInitialized": false
+      "variations": {
+        "1": {
+          "label": "1",
+          "available": true
+        },
+        "white / 36-38 / 40-42": {
+          "label": "white / 36-38 / 40-42",
+          "available": false
+        },
+        "1 / 83 / light beige": {
+          "label": "1 / 83 / light beige",
+          "available": true
+        },
+        "light beige / 36-38 / 40-42": {
+          "label": "light beige / 36-38 / 40-42",
+          "available": false
+        },
+        "選択肢6": {
+          "label": "選択肢6",
+          "available": false
+        }
+      },
+      "variationsInitialized": true
     }
   }
 }
