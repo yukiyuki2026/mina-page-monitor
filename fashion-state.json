@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -141,7 +141,7 @@
     "HN0082": {
       "productId": "HN0082",
       "productName": "STRIPE SQUARE SCARF＜hikaru noguchi＞",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -4952,27 +4952,71 @@
     "DN4652": {
       "productId": "DN4652",
       "productName": "fêteバルーンワイドデニム",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
         "green / 32 / 34": {
           "label": "green / 32 / 34",
           "available": false
+        },
+        "20 / 38 / green": {
+          "label": "20 / 38 / green",
+          "available": true
         },
         "gray / 32 / 34": {
           "label": "gray / 32 / 34",
           "available": false
         },
+        "60 / 34 / gray": {
+          "label": "60 / 34 / gray",
+          "available": true
+        },
+        "60 / 36 / gray": {
+          "label": "60 / 36 / gray",
+          "available": true
+        },
+        "60 / 38 / gray": {
+          "label": "60 / 38 / gray",
+          "available": true
+        },
+        "60 / 40 / gray": {
+          "label": "60 / 40 / gray",
+          "available": true
+        },
         "black / 32 / 34": {
           "label": "black / 32 / 34",
           "available": false
         },
-        "選択肢17": {
-          "label": "選択肢17",
+        "98 / 34 / black": {
+          "label": "98 / 34 / black",
+          "available": true
+        },
+        "98 / 36 / black": {
+          "label": "98 / 36 / black",
+          "available": true
+        },
+        "98 / 38 / black": {
+          "label": "98 / 38 / black",
+          "available": true
+        },
+        "98 / 40 / black": {
+          "label": "98 / 40 / black",
+          "available": true
+        },
+        "選択肢19": {
+          "label": "選択肢19",
           "available": false
         }
       },
@@ -5169,27 +5213,31 @@
     "AEA9547": {
       "productId": "AEA9547",
       "productName": "tambourinetoast bag2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
+        "2": {
+          "label": "2",
+          "available": true
+        },
         "pink beige / free": {
           "label": "pink beige / FREE",
           "available": false
         },
-        "navy / free": {
-          "label": "navy / FREE",
-          "available": false
+        "32 / 0 / navy": {
+          "label": "32 / 0 / navy",
+          "available": true
         },
         "blue green / free": {
           "label": "blue green / FREE",
           "available": false
         },
-        "選択肢5": {
-          "label": "選択肢5",
+        "選択肢6": {
+          "label": "選択肢6",
           "available": false
         }
       },
@@ -5792,6 +5840,14 @@
         }
       },
       "variationsInitialized": true
+    },
+    "AEA8121": {
+      "productId": "AEA8121",
+      "productName": "wind landニットカーディガン",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
     }
   }
 }
