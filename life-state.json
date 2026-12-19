@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -24,12 +24,16 @@
           "label": "4",
           "available": true
         },
+        "5": {
+          "label": "5",
+          "available": true
+        },
         "life puzzle navy free / free": {
           "label": "life puzzle navy FREE / FREE",
           "available": true
         },
-        "選択肢6": {
-          "label": "選択肢6",
+        "選択肢7": {
+          "label": "選択肢7",
           "available": false
         }
       },
@@ -143,10 +147,6 @@
           "label": "4",
           "available": true
         },
-        "5": {
-          "label": "5",
-          "available": true
-        },
         "run run run blue free / free": {
           "label": "run run run blue FREE / FREE",
           "available": false
@@ -155,8 +155,8 @@
           "label": "symphony white FREE / FREE",
           "available": true
         },
-        "選択肢8": {
-          "label": "選択肢8",
+        "選択肢7": {
+          "label": "選択肢7",
           "available": false
         }
       },
