@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -6339,6 +6339,14 @@
         }
       },
       "variationsInitialized": true
+    },
+    "AEA6085PB": {
+      "productId": "AEA6085PB",
+      "productName": "tambourineショートコート",
+      "isSoldOut": false,
+      "advanceAnnouncement": "",
+      "variations": {},
+      "variationsInitialized": false
     }
   }
 }
