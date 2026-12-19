@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -116,23 +116,19 @@
     "AEA7459PS": {
       "productId": "AEA7459PS",
       "productName": "ribbon stickサコッシュ",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "2": {
-          "label": "2",
-          "available": true
+        "red / free": {
+          "label": "red / FREE",
+          "available": false
         },
-        "40 / 0 / red": {
-          "label": "40 / 0 / red",
-          "available": true
-        },
-        "選択肢4": {
-          "label": "選択肢4",
+        "選択肢3": {
+          "label": "選択肢3",
           "available": false
         }
       },
@@ -5832,10 +5828,6 @@
           "label": "7",
           "available": true
         },
-        "8": {
-          "label": "8",
-          "available": true
-        },
         "beige / free": {
           "label": "beige / FREE",
           "available": false
@@ -5844,8 +5836,8 @@
           "label": "60 / 0 / gray",
           "available": true
         },
-        "選択肢11": {
-          "label": "選択肢11",
+        "選択肢10": {
+          "label": "選択肢10",
           "available": false
         }
       },
