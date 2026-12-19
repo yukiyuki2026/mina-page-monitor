@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -5031,10 +5031,6 @@
           "label": "gray / 32 / 34",
           "available": false
         },
-        "60 / 34 / gray": {
-          "label": "60 / 34 / gray",
-          "available": true
-        },
         "60 / 36 / gray": {
           "label": "60 / 36 / gray",
           "available": true
@@ -5280,9 +5276,9 @@
           "label": "pink beige / FREE",
           "available": false
         },
-        "32 / 0 / navy": {
-          "label": "32 / 0 / navy",
-          "available": true
+        "navy / free": {
+          "label": "navy / FREE",
+          "available": false
         },
         "blue green / free": {
           "label": "blue green / FREE",
