@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 20,
+  "detailCursor": 30,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -6306,10 +6306,87 @@
     },
     "AEA6085PB": {
       "productId": "AEA6085PB",
-      "productName": "こちらの商品は掲載を終了いたしました。",
+      "productName": "tambourineショートコート2026-27 a/w",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {},
+      "variations": {
+        "1": {
+          "label": "1",
+          "available": true
+        },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "32 / 9 / navy": {
+          "label": "32 / 9 / navy",
+          "available": true
+        },
+        "32 / 10 / navy": {
+          "label": "32 / 10 / navy",
+          "available": true
+        },
+        "32 / 11 / navy": {
+          "label": "32 / 11 / navy",
+          "available": true
+        },
+        "32 / 12 / navy": {
+          "label": "32 / 12 / navy",
+          "available": true
+        },
+        "32 / 13 / navy": {
+          "label": "32 / 13 / navy",
+          "available": true
+        },
+        "32 / 16 / navy": {
+          "label": "32 / 16 / navy",
+          "available": true
+        },
+        "navy / 90 / 100": {
+          "label": "navy / 90 / 100",
+          "available": false
+        },
+        "51 / 9 / light brown": {
+          "label": "51 / 9 / light brown",
+          "available": true
+        },
+        "51 / 10 / light brown": {
+          "label": "51 / 10 / light brown",
+          "available": true
+        },
+        "51 / 11 / light brown": {
+          "label": "51 / 11 / light brown",
+          "available": true
+        },
+        "51 / 12 / light brown": {
+          "label": "51 / 12 / light brown",
+          "available": true
+        },
+        "51 / 13 / light brown": {
+          "label": "51 / 13 / light brown",
+          "available": true
+        },
+        "51 / 16 / light brown": {
+          "label": "51 / 16 / light brown",
+          "available": true
+        },
+        "51 / 17 / light brown": {
+          "label": "51 / 17 / light brown",
+          "available": true
+        },
+        "light brown / 90 / 100": {
+          "label": "light brown / 90 / 100",
+          "available": false
+        },
+        "選択肢20": {
+          "label": "選択肢20",
+          "available": false
+        }
+      },
       "variationsInitialized": true
     }
   }
