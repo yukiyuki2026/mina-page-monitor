@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 50,
+  "detailCursor": 60,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -321,7 +321,7 @@
     "AEA7462_63PS": {
       "productId": "AEA7462_63PS",
       "productName": "trollサコッシュ",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -6164,7 +6164,7 @@
     "AEA7429P": {
       "productId": "AEA7429P",
       "productName": "chouchoバックパック＜こども ビームス＞",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
