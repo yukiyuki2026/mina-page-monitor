@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -3241,14 +3241,6 @@
           "label": "3",
           "available": true
         },
-        "4": {
-          "label": "4",
-          "available": true
-        },
-        "5": {
-          "label": "5",
-          "available": true
-        },
         "white s l / s": {
           "label": "white S L / S",
           "available": false
@@ -3281,8 +3273,8 @@
           "label": "brown S L / L",
           "available": false
         },
-        "選択肢14": {
-          "label": "選択肢14",
+        "選択肢12": {
+          "label": "選択肢12",
           "available": false
         }
       },
