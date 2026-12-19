@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -2076,7 +2076,7 @@
         },
         "mint l / l": {
           "label": "mint L / L",
-          "available": false
+          "available": true
         },
         "navy s l / s": {
           "label": "navy S L / S",
@@ -3560,7 +3560,7 @@
         },
         "gray s l / l": {
           "label": "gray S L / L",
-          "available": false
+          "available": true
         },
         "black s l / s": {
           "label": "black S L / S",
