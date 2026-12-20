@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -877,10 +877,6 @@
           "label": "3",
           "available": true
         },
-        "4": {
-          "label": "4",
-          "available": true
-        },
         "mustard s l / s": {
           "label": "mustard S L / S",
           "available": true
@@ -921,8 +917,8 @@
           "label": "gray mix S L / L",
           "available": true
         },
-        "選択肢15": {
-          "label": "選択肢15",
+        "選択肢14": {
+          "label": "選択肢14",
           "available": false
         }
       },
