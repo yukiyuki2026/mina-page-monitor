@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 30,
+  "detailCursor": 40,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -1671,10 +1671,6 @@
         "khaki / 36 / 38": {
           "label": "khaki / 36 / 38",
           "available": false
-        },
-        "25 / 38 / khaki": {
-          "label": "25 / 38 / khaki",
-          "available": true
         },
         "gray / 36 / 38": {
           "label": "gray / 36 / 38",
