@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -262,9 +262,9 @@
           "label": "10",
           "available": true
         },
-        "70 / 2 / mix": {
-          "label": "70 / 2 / mix",
-          "available": true
+        "mix / s / m": {
+          "label": "mix / S / M",
+          "available": false
         },
         "70 / 3 / mix": {
           "label": "70 / 3 / mix",
