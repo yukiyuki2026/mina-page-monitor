@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -1268,7 +1268,7 @@
     "FC0553GGPA": {
       "productId": "FC0553GGPA",
       "productName": "anemoneファブリック",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "colors": {
         "green|151": {
