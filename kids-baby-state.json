@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 50,
+  "detailCursor": 60,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -5909,7 +5909,7 @@
     "EV2144": {
       "productId": "EV2144",
       "productName": "kukkaぬいぐるみ -dark gray-",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -5942,7 +5942,7 @@
     "EV2145": {
       "productId": "EV2145",
       "productName": "runoぬいぐるみ -light gray-",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
