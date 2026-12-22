@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -3816,40 +3816,7 @@
       "productName": "forest ringブラウス",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {
-        "1": {
-          "label": "1",
-          "available": true
-        },
-        "2": {
-          "label": "2",
-          "available": true
-        },
-        "53 / 36 / brown mix": {
-          "label": "53 / 36 / brown mix",
-          "available": true
-        },
-        "brown mix / 36 / 38": {
-          "label": "brown mix / 36 / 38",
-          "available": false
-        },
-        "53 / 40 / brown mix": {
-          "label": "53 / 40 / brown mix",
-          "available": true
-        },
-        "63 / 36 / gray mix": {
-          "label": "63 / 36 / gray mix",
-          "available": true
-        },
-        "gray mix / 36 / 38": {
-          "label": "gray mix / 36 / 38",
-          "available": false
-        },
-        "選択肢9": {
-          "label": "選択肢9",
-          "available": false
-        }
-      },
+      "variations": {},
       "variationsInitialized": true
     },
     "EV2114": {
