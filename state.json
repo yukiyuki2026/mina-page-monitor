@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -1169,7 +1169,23 @@
       "productName": "tambourineファブリック",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "colors": {},
+      "colors": {
+        "white|118": {
+          "color": "white",
+          "width": "118",
+          "available": false
+        },
+        "light green|118": {
+          "color": "light green",
+          "width": "118",
+          "available": false
+        },
+        "light blue|118": {
+          "color": "light blue",
+          "width": "118",
+          "available": false
+        }
+      },
       "colorsInitialized": true
     },
     "FC0563": {
@@ -1331,7 +1347,23 @@
       "productName": "sora check ファブリック 柄 small",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "colors": {},
+      "colors": {
+        "green|150": {
+          "color": "green",
+          "width": "150",
+          "available": false
+        },
+        "navy|150": {
+          "color": "navy",
+          "width": "150",
+          "available": false
+        },
+        "black|150": {
+          "color": "black",
+          "width": "150",
+          "available": false
+        }
+      },
       "colorsInitialized": true
     },
     "FC0556": {
