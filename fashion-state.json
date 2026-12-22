@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -3739,9 +3739,9 @@
           "label": "1",
           "available": true
         },
-        "6 / 70 / beige": {
-          "label": "6 / 70 / beige",
-          "available": true
+        "beige / 22-24cm": {
+          "label": "beige / 22-24CM",
+          "available": false
         },
         "navy / 22-24cm": {
           "label": "navy / 22-24CM",
