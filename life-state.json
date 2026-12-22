@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -3608,27 +3608,10 @@
     },
     "ADA7686": {
       "productId": "ADA7686",
-      "productName": "life puzzleブランケット",
+      "productName": "こちらの商品は掲載を終了いたしました。",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "variations": {
-        "1": {
-          "label": "1",
-          "available": true
-        },
-        "navy xs / xs": {
-          "label": "navy XS / XS",
-          "available": false
-        },
-        "gray xs / xs": {
-          "label": "gray XS / XS",
-          "available": false
-        },
-        "選択肢4": {
-          "label": "選択肢4",
-          "available": false
-        }
-      },
+      "variations": {},
       "variationsInitialized": true
     },
     "ABA7432": {
