@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -3829,9 +3829,9 @@
           "label": "53 / 36 / brown mix",
           "available": true
         },
-        "53 / 38 / brown mix": {
-          "label": "53 / 38 / brown mix",
-          "available": true
+        "brown mix / 36 / 38": {
+          "label": "brown mix / 36 / 38",
+          "available": false
         },
         "53 / 40 / brown mix": {
           "label": "53 / 40 / brown mix",
