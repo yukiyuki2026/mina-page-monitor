@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -1092,16 +1092,16 @@
     "AEA9517": {
       "productId": "AEA9517",
       "productName": "ilomuffin bag2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "navy / s": {
-          "label": "navy / S",
-          "available": false
+        "32 / 2 / navy": {
+          "label": "32 / 2 / navy",
+          "available": true
         },
         "blue gray / s": {
           "label": "blue gray / S",
