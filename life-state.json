@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -291,7 +291,7 @@
         },
         "tambourine yellow s l / l": {
           "label": "tambourine yellow S L / L",
-          "available": false
+          "available": true
         },
         "tambourine beige s l / s": {
           "label": "tambourine beige S L / S",
@@ -505,7 +505,7 @@
         },
         "tambourine dark navy l / l": {
           "label": "tambourine dark navy L / L",
-          "available": false
+          "available": true
         },
         "surplus pink s / s": {
           "label": "surplus pink S / S",
@@ -627,7 +627,7 @@
         },
         "run run run blue l / l": {
           "label": "run run run blue L / L",
-          "available": false
+          "available": true
         },
         "bird mix l / l": {
           "label": "bird mix L / L",
@@ -635,7 +635,7 @@
         },
         "rosy pink l / l": {
           "label": "rosy pink L / L",
-          "available": false
+          "available": true
         },
         "papurikko black l / l": {
           "label": "papurikko black L / L",
@@ -647,7 +647,7 @@
         },
         "carnival dark navy l / l": {
           "label": "carnival dark navy L / L",
-          "available": false
+          "available": true
         },
         "troll black l / l": {
           "label": "troll black L / L",
@@ -3237,9 +3237,17 @@
           "label": "3",
           "available": true
         },
+        "4": {
+          "label": "4",
+          "available": true
+        },
+        "5": {
+          "label": "5",
+          "available": true
+        },
         "white s l / s": {
           "label": "white S L / S",
-          "available": false
+          "available": true
         },
         "white s l / l": {
           "label": "white S L / L",
@@ -3269,8 +3277,8 @@
           "label": "brown S L / L",
           "available": false
         },
-        "選択肢12": {
-          "label": "選択肢12",
+        "選択肢14": {
+          "label": "選択肢14",
           "available": false
         }
       },
