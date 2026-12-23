@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -299,7 +299,7 @@
         },
         "tambourine light blue s l / s": {
           "label": "tambourine light blue S L / S",
-          "available": true
+          "available": false
         },
         "tambourine light blue s l / l": {
           "label": "tambourine light blue S L / L",
