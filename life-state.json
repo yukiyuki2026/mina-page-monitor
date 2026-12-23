@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -131,16 +131,32 @@
           "label": "1",
           "available": true
         },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "4": {
+          "label": "4",
+          "available": true
+        },
+        "5": {
+          "label": "5",
+          "available": true
+        },
         "run run run blue free / free": {
           "label": "run run run blue FREE / FREE",
-          "available": false
+          "available": true
         },
         "symphony white free / free": {
           "label": "symphony white FREE / FREE",
-          "available": false
+          "available": true
         },
-        "選択肢4": {
-          "label": "選択肢4",
+        "選択肢8": {
+          "label": "選択肢8",
           "available": false
         }
       },
@@ -2307,6 +2323,10 @@
           "label": "5",
           "available": true
         },
+        "6": {
+          "label": "6",
+          "available": true
+        },
         "green s m / s": {
           "label": "green S M / S",
           "available": true
@@ -2317,14 +2337,14 @@
         },
         "gray s m / s": {
           "label": "gray S M / S",
-          "available": false
+          "available": true
         },
         "gray s m / m": {
           "label": "gray S M / M",
           "available": true
         },
-        "選択肢10": {
-          "label": "選択肢10",
+        "選択肢11": {
+          "label": "選択肢11",
           "available": false
         }
       },
