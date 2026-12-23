@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -4858,7 +4858,7 @@
         },
         "blue mix s l / s": {
           "label": "blue mix S L / S",
-          "available": true
+          "available": false
         },
         "blue mix s l / l": {
           "label": "blue mix S L / L",
