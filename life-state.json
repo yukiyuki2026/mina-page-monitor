@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -925,28 +925,7 @@
       "productName": "surplusbolo 時計",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {
-        "1": {
-          "label": "1",
-          "available": true
-        },
-        "2": {
-          "label": "2",
-          "available": true
-        },
-        "blue mix free / free": {
-          "label": "blue mix FREE / FREE",
-          "available": true
-        },
-        "pink mix free / free": {
-          "label": "pink mix FREE / FREE",
-          "available": true
-        },
-        "選択肢5": {
-          "label": "選択肢5",
-          "available": false
-        }
-      },
+      "variations": {},
       "variationsInitialized": true
     },
     "EV2170": {
@@ -4588,6 +4567,42 @@
           "label": "1",
           "available": true
         },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "4": {
+          "label": "4",
+          "available": true
+        },
+        "5": {
+          "label": "5",
+          "available": true
+        },
+        "6": {
+          "label": "6",
+          "available": true
+        },
+        "7": {
+          "label": "7",
+          "available": true
+        },
+        "8": {
+          "label": "8",
+          "available": true
+        },
+        "9": {
+          "label": "9",
+          "available": true
+        },
+        "10": {
+          "label": "10",
+          "available": true
+        },
         "rain chukka blue free / free": {
           "label": "rain chukka blue FREE / FREE",
           "available": false
@@ -4598,15 +4613,15 @@
         },
         "hana hane yellow free / free": {
           "label": "hana hane yellow FREE / FREE",
-          "available": false
+          "available": true
         },
         "hana hane light pink free / free": {
           "label": "hana hane light pink FREE / FREE",
-          "available": false
+          "available": true
         },
         "hana hane navy free / free": {
           "label": "hana hane navy FREE / FREE",
-          "available": false
+          "available": true
         },
         "hana hane light blue free / free": {
           "label": "hana hane light blue FREE / FREE",
@@ -4614,7 +4629,7 @@
         },
         "hana hane green free / free": {
           "label": "hana hane green FREE / FREE",
-          "available": false
+          "available": true
         },
         "look blue free / free": {
           "label": "look blue FREE / FREE",
@@ -4648,8 +4663,8 @@
           "label": "anone-anone light blue FREE / FREE",
           "available": false
         },
-        "選択肢17": {
-          "label": "選択肢17",
+        "選択肢26": {
+          "label": "選択肢26",
           "available": false
         }
       },
@@ -4735,11 +4750,11 @@
         },
         "hütte green free / free": {
           "label": "hütte green FREE / FREE",
-          "available": false
+          "available": true
         },
         "hütte blue free / free": {
           "label": "hütte blue FREE / FREE",
-          "available": false
+          "available": true
         },
         "hütte gray free / free": {
           "label": "hütte gray FREE / FREE",
