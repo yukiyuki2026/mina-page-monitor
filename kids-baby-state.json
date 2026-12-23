@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -5864,7 +5864,7 @@
     "EV2144": {
       "productId": "EV2144",
       "productName": "kukkaぬいぐるみ -dark gray-",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -5875,9 +5875,9 @@
           "label": "beige / FREE",
           "available": false
         },
-        "green / free": {
-          "label": "green / FREE",
-          "available": false
+        "20 / 0 / green": {
+          "label": "20 / 0 / green",
+          "available": true
         },
         "pink / free": {
           "label": "pink / FREE",
@@ -5897,35 +5897,51 @@
     "EV2145": {
       "productId": "EV2145",
       "productName": "runoぬいぐるみ -light gray-",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "4": {
+          "label": "4",
+          "available": true
+        },
+        "5": {
+          "label": "5",
+          "available": true
+        },
         "yellow / free": {
           "label": "yellow / FREE",
           "available": false
         },
-        "green / free": {
-          "label": "green / FREE",
-          "available": false
+        "20 / 0 / green": {
+          "label": "20 / 0 / green",
+          "available": true
         },
         "blue / free": {
           "label": "blue / FREE",
           "available": false
         },
-        "light blue / free": {
-          "label": "light blue / FREE",
-          "available": false
+        "31 / 0 / light blue": {
+          "label": "31 / 0 / light blue",
+          "available": true
         },
         "gray / free": {
           "label": "gray / FREE",
           "available": false
         },
-        "選択肢7": {
-          "label": "選択肢7",
+        "選択肢11": {
+          "label": "選択肢11",
           "available": false
         }
       },
@@ -5934,23 +5950,39 @@
     "EV2146": {
       "productId": "EV2146",
       "productName": "runoぬいぐるみ -dark green-",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "yellow / free": {
-          "label": "yellow / FREE",
-          "available": false
+        "2": {
+          "label": "2",
+          "available": true
         },
-        "navy / free": {
-          "label": "navy / FREE",
-          "available": false
+        "3": {
+          "label": "3",
+          "available": true
         },
-        "選択肢4": {
-          "label": "選択肢4",
+        "4": {
+          "label": "4",
+          "available": true
+        },
+        "5": {
+          "label": "5",
+          "available": true
+        },
+        "10 / 0 / yellow": {
+          "label": "10 / 0 / yellow",
+          "available": true
+        },
+        "32 / 0 / navy": {
+          "label": "32 / 0 / navy",
+          "available": true
+        },
+        "選択肢8": {
+          "label": "選択肢8",
           "available": false
         }
       },
