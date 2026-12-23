@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -2348,9 +2348,9 @@
           "label": "55 / 36 / camel",
           "available": true
         },
-        "55 / 38 / camel": {
-          "label": "55 / 38 / camel",
-          "available": true
+        "camel / 36 / 38": {
+          "label": "camel / 36 / 38",
+          "available": false
         },
         "55 / 40 / camel": {
           "label": "55 / 40 / camel",
