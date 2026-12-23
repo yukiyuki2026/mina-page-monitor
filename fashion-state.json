@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -5382,6 +5382,14 @@
           "label": "1",
           "available": true
         },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
         "6 / 2 / beige": {
           "label": "6 / 2 / beige",
           "available": true
@@ -5394,9 +5402,25 @@
           "label": "6 / 4 / beige",
           "available": true
         },
-        "blue / s / m": {
-          "label": "blue / S / M",
-          "available": false
+        "30 / 2 / blue": {
+          "label": "30 / 2 / blue",
+          "available": true
+        },
+        "30 / 3 / blue": {
+          "label": "30 / 3 / blue",
+          "available": true
+        },
+        "30 / 4 / blue": {
+          "label": "30 / 4 / blue",
+          "available": true
+        },
+        "31 / 2 / light blue": {
+          "label": "31 / 2 / light blue",
+          "available": true
+        },
+        "31 / 3 / light blue": {
+          "label": "31 / 3 / light blue",
+          "available": true
         },
         "light blue / s / m": {
           "label": "light blue / S / M",
@@ -5406,8 +5430,16 @@
           "label": "charcoal / S / M",
           "available": false
         },
-        "選択肢14": {
-          "label": "選択肢14",
+        "65 / 3 / charcoal": {
+          "label": "65 / 3 / charcoal",
+          "available": true
+        },
+        "65 / 4 / charcoal": {
+          "label": "65 / 4 / charcoal",
+          "available": true
+        },
+        "選択肢16": {
+          "label": "選択肢16",
           "available": false
         }
       },
@@ -5499,7 +5531,7 @@
     "AEA9711": {
       "productId": "AEA9711",
       "productName": "tambourineショルダーバッグ",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
