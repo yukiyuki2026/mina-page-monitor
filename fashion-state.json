@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -174,32 +174,68 @@
     "PI0315": {
       "productId": "PI0315",
       "productName": "maisema bag",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "a (mix) / free": {
-          "label": "A (mix) / FREE",
-          "available": false
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "4": {
+          "label": "4",
+          "available": true
+        },
+        "5": {
+          "label": "5",
+          "available": true
+        },
+        "6": {
+          "label": "6",
+          "available": true
+        },
+        "7": {
+          "label": "7",
+          "available": true
+        },
+        "8": {
+          "label": "8",
+          "available": true
+        },
+        "9": {
+          "label": "9",
+          "available": true
+        },
+        "10": {
+          "label": "10",
+          "available": true
+        },
+        "1536 / 0 / a (mix)": {
+          "label": "1536 / 0 / A (mix)",
+          "available": true
         },
         "b (mix) / free": {
           "label": "B (mix) / FREE",
           "available": false
         },
-        "c (mix) / free": {
-          "label": "C (mix) / FREE",
-          "available": false
+        "1565 / 0 / c (mix)": {
+          "label": "1565 / 0 / C (mix)",
+          "available": true
         },
         "d (mix) / free": {
           "label": "D (mix) / FREE",
           "available": false
         },
-        "e (mix) / free": {
-          "label": "E (mix) / FREE",
-          "available": false
+        "1563 / 0 / e (mix)": {
+          "label": "1563 / 0 / E (mix)",
+          "available": true
         },
         "f (dark mix) / free": {
           "label": "F (dark mix) / FREE",
@@ -209,8 +245,8 @@
           "label": "G (dark mix) / FREE",
           "available": false
         },
-        "選択肢9": {
-          "label": "選択肢9",
+        "選択肢18": {
+          "label": "選択肢18",
           "available": false
         }
       },
@@ -534,7 +570,7 @@
     "AEA9501": {
       "productId": "AEA9501",
       "productName": "knollretki2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -3472,7 +3508,7 @@
     "AEA9494": {
       "productId": "AEA9494",
       "productName": "tori bag2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -5086,6 +5122,10 @@
           "label": "green / 32 / 34",
           "available": false
         },
+        "20 / 34 / green": {
+          "label": "20 / 34 / green",
+          "available": true
+        },
         "gray / 32 / 34": {
           "label": "gray / 32 / 34",
           "available": false
@@ -5108,10 +5148,6 @@
         },
         "98 / 36 / black": {
           "label": "98 / 36 / black",
-          "available": true
-        },
-        "98 / 38 / black": {
-          "label": "98 / 38 / black",
           "available": true
         },
         "選択肢19": {
