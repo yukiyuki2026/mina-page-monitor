@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -2010,7 +2010,7 @@
     "ACA7596_DAEA": {
       "productId": "ACA7596_DAEA",
       "productName": "run run runブランケット",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -4838,7 +4838,7 @@
         },
         "yellow mix s l / s": {
           "label": "yellow mix S L / S",
-          "available": false
+          "available": true
         },
         "yellow mix s l / l": {
           "label": "yellow mix S L / L",
