@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 30,
+  "detailCursor": 40,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -725,9 +725,9 @@
           "label": "27 / 38 / mint",
           "available": true
         },
-        "mint / 36 / 38": {
-          "label": "mint / 36 / 38",
-          "available": false
+        "27 / 40 / mint": {
+          "label": "27 / 40 / mint",
+          "available": true
         },
         "charcoal / 36 / 38": {
           "label": "charcoal / 36 / 38",
@@ -1026,7 +1026,7 @@
     "AEA3256": {
       "productId": "AEA3256",
       "productName": "anemoneドレス2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -1036,6 +1036,10 @@
         "beige / 36 / 38": {
           "label": "beige / 36 / 38",
           "available": false
+        },
+        "6 / 40 / beige": {
+          "label": "6 / 40 / beige",
+          "available": true
         },
         "navy / 36 / 38": {
           "label": "navy / 36 / 38",
@@ -1192,13 +1196,17 @@
           "label": "navy / 36 / 38",
           "available": false
         },
-        "brown / 36 / 38": {
-          "label": "brown / 36 / 38",
-          "available": false
+        "50 / 36 / brown": {
+          "label": "50 / 36 / brown",
+          "available": true
         },
         "50 / 38 / brown": {
           "label": "50 / 38 / brown",
           "available": true
+        },
+        "brown / 36 / 38": {
+          "label": "brown / 36 / 38",
+          "available": false
         },
         "選択肢11": {
           "label": "選択肢11",
@@ -1569,9 +1577,9 @@
           "label": "3",
           "available": true
         },
-        "navy / 36 / 38": {
-          "label": "navy / 36 / 38",
-          "available": false
+        "32 / 36 / navy": {
+          "label": "32 / 36 / navy",
+          "available": true
         },
         "32 / 38 / navy": {
           "label": "32 / 38 / navy",
@@ -2102,6 +2110,10 @@
         "ivory / 36 / 38": {
           "label": "ivory / 36 / 38",
           "available": false
+        },
+        "7 / 38 / ivory": {
+          "label": "7 / 38 / ivory",
+          "available": true
         },
         "20 / 36 / green": {
           "label": "20 / 36 / green",
@@ -3397,6 +3409,10 @@
         "navy / 36 / 38": {
           "label": "navy / 36 / 38",
           "available": false
+        },
+        "32 / 38 / navy": {
+          "label": "32 / 38 / navy",
+          "available": true
         },
         "32 / 40 / navy": {
           "label": "32 / 40 / navy",
@@ -5161,9 +5177,13 @@
           "label": "61 / 36 / light gray",
           "available": true
         },
-        "light gray / 36 / 38": {
-          "label": "light gray / 36 / 38",
-          "available": false
+        "61 / 38 / light gray": {
+          "label": "61 / 38 / light gray",
+          "available": true
+        },
+        "61 / 40 / light gray": {
+          "label": "61 / 40 / light gray",
+          "available": true
         },
         "black / 36 / 38": {
           "label": "black / 36 / 38",
@@ -5240,20 +5260,16 @@
     "AEA9547": {
       "productId": "AEA9547",
       "productName": "tambourinetoast bag2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "2": {
-          "label": "2",
+        "5 / 0 / pink beige": {
+          "label": "5 / 0 / pink beige",
           "available": true
-        },
-        "pink beige / free": {
-          "label": "pink beige / FREE",
-          "available": false
         },
         "32 / 0 / navy": {
           "label": "32 / 0 / navy",
@@ -5263,8 +5279,8 @@
           "label": "blue green / FREE",
           "available": false
         },
-        "選択肢6": {
-          "label": "選択肢6",
+        "選択肢5": {
+          "label": "選択肢5",
           "available": false
         }
       },
@@ -5485,23 +5501,27 @@
     "AEA7960S": {
       "productId": "AEA7960S",
       "productName": "trollブローチ",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "silver / free": {
-          "label": "silver / FREE",
-          "available": false
+        "2": {
+          "label": "2",
+          "available": true
         },
-        "black / free": {
-          "label": "black / FREE",
-          "available": false
+        "95 / 0 / silver": {
+          "label": "95 / 0 / silver",
+          "available": true
         },
-        "選択肢4": {
-          "label": "選択肢4",
+        "98 / 0 / black": {
+          "label": "98 / 0 / black",
+          "available": true
+        },
+        "選択肢5": {
+          "label": "選択肢5",
           "available": false
         }
       },
