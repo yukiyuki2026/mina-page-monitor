@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -6277,9 +6277,13 @@
           "label": "32 / 16 / navy",
           "available": true
         },
-        "navy / 100 / 110": {
-          "label": "navy / 100 / 110",
-          "available": false
+        "32 / 17 / navy": {
+          "label": "32 / 17 / navy",
+          "available": true
+        },
+        "32 / 160 / navy": {
+          "label": "32 / 160 / navy",
+          "available": true
         },
         "50 / 10 / brown": {
           "label": "50 / 10 / brown",
@@ -6301,9 +6305,9 @@
           "label": "50 / 16 / brown",
           "available": true
         },
-        "brown / 100 / 110": {
-          "label": "brown / 100 / 110",
-          "available": false
+        "50 / 17 / brown": {
+          "label": "50 / 17 / brown",
+          "available": true
         },
         "50 / 160 / brown": {
           "label": "50 / 160 / brown",
