@@ -1,11 +1,11 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
       "productName": "tambourineunelma bag2026-27 a/w",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -16,9 +16,9 @@
           "label": "navy / FREE",
           "available": false
         },
-        "light brown / free": {
-          "label": "light brown / FREE",
-          "available": false
+        "51 / 0 / light brown": {
+          "label": "51 / 0 / light brown",
+          "available": true
         },
         "選択肢4": {
           "label": "選択肢4",
