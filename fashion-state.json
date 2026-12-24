@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -303,9 +303,9 @@
           "label": "25 / 38 / khaki",
           "available": true
         },
-        "khaki / 36 / 38": {
-          "label": "khaki / 36 / 38",
-          "available": false
+        "25 / 40 / khaki": {
+          "label": "25 / 40 / khaki",
+          "available": true
         },
         "32 / 36 / navy": {
           "label": "32 / 36 / navy",
@@ -5414,6 +5414,14 @@
           "label": "3",
           "available": true
         },
+        "4": {
+          "label": "4",
+          "available": true
+        },
+        "5": {
+          "label": "5",
+          "available": true
+        },
         "beige / s / m": {
           "label": "beige / S / M",
           "available": false
@@ -5446,13 +5454,13 @@
           "label": "31 / 3 / light blue",
           "available": true
         },
-        "light blue / s / m": {
-          "label": "light blue / S / M",
-          "available": false
+        "31 / 4 / light blue": {
+          "label": "31 / 4 / light blue",
+          "available": true
         },
-        "charcoal / s / m": {
-          "label": "charcoal / S / M",
-          "available": false
+        "65 / 2 / charcoal": {
+          "label": "65 / 2 / charcoal",
+          "available": true
         },
         "65 / 3 / charcoal": {
           "label": "65 / 3 / charcoal",
@@ -5462,8 +5470,8 @@
           "label": "65 / 4 / charcoal",
           "available": true
         },
-        "選択肢16": {
-          "label": "選択肢16",
+        "選択肢18": {
+          "label": "選択肢18",
           "available": false
         }
       },
