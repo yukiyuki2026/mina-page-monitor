@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -5570,9 +5570,9 @@
           "label": "31 / 4 / light blue",
           "available": true
         },
-        "65 / 2 / charcoal": {
-          "label": "65 / 2 / charcoal",
-          "available": true
+        "charcoal / s / m": {
+          "label": "charcoal / S / M",
+          "available": false
         },
         "65 / 3 / charcoal": {
           "label": "65 / 3 / charcoal",
