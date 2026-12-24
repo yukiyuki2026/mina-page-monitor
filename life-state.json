@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 30,
+  "detailCursor": 40,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -1234,11 +1234,11 @@
         },
         "navy s l / s": {
           "label": "navy S L / S",
-          "available": true
+          "available": false
         },
         "navy s l / l": {
           "label": "navy S L / L",
-          "available": true
+          "available": false
         },
         "blue gray s l / s": {
           "label": "blue gray S L / S",
@@ -1680,7 +1680,7 @@
         },
         "yellow mix xs s l / l": {
           "label": "yellow mix XS S L / L",
-          "available": false
+          "available": true
         },
         "green mix s l / s": {
           "label": "green mix S L / S",
