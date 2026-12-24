@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -4832,10 +4832,35 @@
     },
     "ADA7747": {
       "productId": "ADA7747",
-      "productName": "こちらの商品は掲載を終了いたしました。",
+      "productName": "sea skygnocchi cushion2025-26 a/w",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "variations": {},
+      "variations": {
+        "1": {
+          "label": "1",
+          "available": true
+        },
+        "yellow mix s l / s": {
+          "label": "yellow mix S L / S",
+          "available": true
+        },
+        "yellow mix s l / l": {
+          "label": "yellow mix S L / L",
+          "available": true
+        },
+        "blue mix s l / s": {
+          "label": "blue mix S L / S",
+          "available": false
+        },
+        "blue mix s l / l": {
+          "label": "blue mix S L / L",
+          "available": true
+        },
+        "選択肢6": {
+          "label": "選択肢6",
+          "available": false
+        }
+      },
       "variationsInitialized": true
     },
     "RG0021": {
