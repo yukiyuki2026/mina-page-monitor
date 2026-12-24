@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -2010,7 +2010,7 @@
     "ACA7596_DAEA": {
       "productId": "ACA7596_DAEA",
       "productName": "run run runブランケット",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -3952,7 +3952,7 @@
     "EV1647": {
       "productId": "EV1647",
       "productName": "人生包丁",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
