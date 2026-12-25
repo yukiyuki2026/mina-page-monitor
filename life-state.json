@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -4630,7 +4630,7 @@
         },
         "hana hane navy free / free": {
           "label": "hana hane navy FREE / FREE",
-          "available": true
+          "available": false
         },
         "hana hane light blue free / free": {
           "label": "hana hane light blue FREE / FREE",
