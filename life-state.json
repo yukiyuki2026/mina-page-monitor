@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -2704,7 +2704,7 @@
         },
         "following day light blue umbrella bottle / umbrella bottle": {
           "label": "following day light blue UMBRELLA BOTTLE / UMBRELLA BOTTLE",
-          "available": true
+          "available": false
         },
         "選択肢3": {
           "label": "選択肢3",
