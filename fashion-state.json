@@ -1,11 +1,11 @@
 {
   "initialized": true,
-  "detailCursor": 50,
+  "detailCursor": 60,
   "products": {
     "HN0080": {
       "productId": "HN0080",
       "productName": "HAMAGURI SCARF＜hikaru noguchi＞",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -20,9 +20,9 @@
           "label": "blue / FREE",
           "available": false
         },
-        "pink / free": {
-          "label": "pink / FREE",
-          "available": false
+        "41 / 0 / pink": {
+          "label": "41 / 0 / pink",
+          "available": true
         },
         "gray / free": {
           "label": "gray / FREE",
