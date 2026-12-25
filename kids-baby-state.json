@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -5930,7 +5930,7 @@
     "EV2145": {
       "productId": "EV2145",
       "productName": "runoぬいぐるみ -light gray-",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -6140,16 +6140,16 @@
     "AEA7429P": {
       "productId": "AEA7429P",
       "productName": "chouchoバックパック＜こども ビームス＞",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
           "label": "1",
           "available": true
         },
-        "beige / free": {
-          "label": "beige / FREE",
-          "available": false
+        "6 / 0 / beige": {
+          "label": "6 / 0 / beige",
+          "available": true
         },
         "navy / free": {
           "label": "navy / FREE",
