@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 30,
+  "detailCursor": 40,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -6114,9 +6114,9 @@
           "label": "jellybeans mix / FREE",
           "available": false
         },
-        "1304 / 0 / minamo light mix": {
-          "label": "1304 / 0 / minamo light mix",
-          "available": true
+        "minamo light mix / free": {
+          "label": "minamo light mix / FREE",
+          "available": false
         },
         "light mist blue / free": {
           "label": "light mist blue / FREE",
