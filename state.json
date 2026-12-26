@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -247,7 +247,28 @@
       "productName": "tambourineファブリック",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "colors": {},
+      "colors": {
+        "white|115": {
+          "color": "white",
+          "width": "115",
+          "available": true
+        },
+        "dark green|115": {
+          "color": "dark green",
+          "width": "115",
+          "available": true
+        },
+        "navy|115": {
+          "color": "navy",
+          "width": "115",
+          "available": false
+        },
+        "light pink|115": {
+          "color": "light pink",
+          "width": "115",
+          "available": false
+        }
+      },
       "colorsInitialized": true
     },
     "FC0598ELDT": {
@@ -333,7 +354,38 @@
       "productName": "DROPPDRÄLL + chouchoファブリック",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "colors": {},
+      "colors": {
+        "light beige|142": {
+          "color": "light beige",
+          "width": "142",
+          "available": false
+        },
+        "beige|142": {
+          "color": "beige",
+          "width": "142",
+          "available": false
+        },
+        "blue|142": {
+          "color": "blue",
+          "width": "142",
+          "available": false
+        },
+        "light pink|142": {
+          "color": "light pink",
+          "width": "142",
+          "available": false
+        },
+        "light gray|142": {
+          "color": "light gray",
+          "width": "142",
+          "available": false
+        },
+        "blue gray|142": {
+          "color": "blue gray",
+          "width": "142",
+          "available": false
+        }
+      },
       "colorsInitialized": true
     },
     "FC0600YKPD": {
@@ -486,7 +538,23 @@
       "productName": "loloファブリック",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "colors": {},
+      "colors": {
+        "green|152": {
+          "color": "green",
+          "width": "152",
+          "available": false
+        },
+        "light blue|152": {
+          "color": "light blue",
+          "width": "152",
+          "available": false
+        },
+        "pink|152": {
+          "color": "pink",
+          "width": "152",
+          "available": false
+        }
+      },
       "colorsInitialized": true
     },
     "FC0585TBMN": {
