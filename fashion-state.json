@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -3633,10 +3633,6 @@
           "label": "98 / 36 / black",
           "available": true
         },
-        "98 / 38 / black": {
-          "label": "98 / 38 / black",
-          "available": true
-        },
         "black / 36 / 38": {
           "label": "black / 36 / 38",
           "available": false
@@ -3839,7 +3835,7 @@
     "EV2112": {
       "productId": "EV2112",
       "productName": "flower bedソックス",
-      "isSoldOut": true,
+      "isSoldOut": false,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -5608,7 +5604,7 @@
     "SH0452": {
       "productId": "SH0452",
       "productName": "wolf & flowerニットベレー＜hitomi shinoyama＞",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
