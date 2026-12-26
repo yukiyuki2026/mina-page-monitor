@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -141,7 +141,7 @@
     "HN0082": {
       "productId": "HN0082",
       "productName": "STRIPE SQUARE SCARF＜hikaru noguchi＞",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
