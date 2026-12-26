@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -5838,11 +5838,11 @@
         },
         "beige free / free": {
           "label": "beige FREE / FREE",
-          "available": true
+          "available": false
         },
         "navy free / free": {
           "label": "navy FREE / FREE",
-          "available": true
+          "available": false
         },
         "選択肢4": {
           "label": "選択肢4",
