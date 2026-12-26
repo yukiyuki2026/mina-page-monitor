@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -992,7 +992,7 @@
     "AEA9523": {
       "productId": "AEA9523",
       "productName": "tambourinepocket bag2026-27 a/w",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
@@ -4262,13 +4262,17 @@
           "label": "65 / 40 / charcoal",
           "available": true
         },
-        "dark navy / 36 / 38": {
-          "label": "dark navy / 36 / 38",
-          "available": false
+        "x3 / 36 / dark navy": {
+          "label": "X3 / 36 / dark navy",
+          "available": true
         },
         "x3 / 38 / dark navy": {
           "label": "X3 / 38 / dark navy",
           "available": true
+        },
+        "dark navy / 36 / 38": {
+          "label": "dark navy / 36 / 38",
+          "available": false
         },
         "選択肢12": {
           "label": "選択肢12",
@@ -5625,7 +5629,7 @@
     "AEA7960S": {
       "productId": "AEA7960S",
       "productName": "trollブローチ",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
