@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -4275,36 +4275,24 @@
           "label": "1",
           "available": true
         },
-        "2": {
-          "label": "2",
-          "available": true
+        "yellow / free": {
+          "label": "yellow / FREE",
+          "available": false
         },
-        "3": {
-          "label": "3",
-          "available": true
-        },
-        "4": {
-          "label": "4",
-          "available": true
-        },
-        "10 / 0 / yellow": {
-          "label": "10 / 0 / yellow",
-          "available": true
-        },
-        "20 / 0 / green": {
-          "label": "20 / 0 / green",
-          "available": true
+        "green / free": {
+          "label": "green / FREE",
+          "available": false
         },
         "32 / 0 / navy": {
           "label": "32 / 0 / navy",
           "available": true
         },
-        "98 / 0 / black": {
-          "label": "98 / 0 / black",
-          "available": true
+        "black / free": {
+          "label": "black / FREE",
+          "available": false
         },
-        "選択肢9": {
-          "label": "選択肢9",
+        "選択肢6": {
+          "label": "選択肢6",
           "available": false
         }
       },
