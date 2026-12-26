@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 60,
+  "detailCursor": 70,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -12,12 +12,28 @@
           "label": "1",
           "available": true
         },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "4": {
+          "label": "4",
+          "available": true
+        },
+        "5": {
+          "label": "5",
+          "available": true
+        },
         "life puzzle navy free / free": {
           "label": "life puzzle navy FREE / FREE",
           "available": true
         },
-        "選択肢3": {
-          "label": "選択肢3",
+        "選択肢7": {
+          "label": "選択肢7",
           "available": false
         }
       },
@@ -202,7 +218,7 @@
         },
         "surplus pink free / free": {
           "label": "surplus pink FREE / FREE",
-          "available": false
+          "available": true
         },
         "rosy pink free / free": {
           "label": "rosy pink FREE / FREE",
@@ -444,7 +460,7 @@
         },
         "symphony charcoal free / free": {
           "label": "symphony charcoal FREE / FREE",
-          "available": false
+          "available": true
         },
         "選択肢8": {
           "label": "選択肢8",
@@ -554,7 +570,7 @@
         },
         "run run run blue free / free": {
           "label": "run run run blue FREE / FREE",
-          "available": false
+          "available": true
         },
         "musica pink beige free / free": {
           "label": "musica pink beige FREE / FREE",
@@ -2718,12 +2734,28 @@
           "label": "1",
           "available": true
         },
+        "2": {
+          "label": "2",
+          "available": true
+        },
+        "3": {
+          "label": "3",
+          "available": true
+        },
+        "4": {
+          "label": "4",
+          "available": true
+        },
+        "5": {
+          "label": "5",
+          "available": true
+        },
         "following day light blue umbrella bottle / umbrella bottle": {
           "label": "following day light blue UMBRELLA BOTTLE / UMBRELLA BOTTLE",
-          "available": false
+          "available": true
         },
-        "選択肢3": {
-          "label": "選択肢3",
+        "選択肢7": {
+          "label": "選択肢7",
           "available": false
         }
       },
