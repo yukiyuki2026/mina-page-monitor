@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 10,
+  "detailCursor": 20,
   "products": {
     "FC0611RYRK": {
       "productId": "FC0611RYRK",
@@ -1921,28 +1921,7 @@
       "productName": "light berryファブリック",
       "isSoldOut": false,
       "advanceAnnouncement": "",
-      "colors": {
-        "white|147": {
-          "color": "white",
-          "width": "147",
-          "available": false
-        },
-        "light beige|147": {
-          "color": "light beige",
-          "width": "147",
-          "available": false
-        },
-        "navy|147": {
-          "color": "navy",
-          "width": "147",
-          "available": false
-        },
-        "green gray|147": {
-          "color": "green gray",
-          "width": "147",
-          "available": true
-        }
-      },
+      "colors": {},
       "colorsInitialized": true
     },
     "FC0481": {
