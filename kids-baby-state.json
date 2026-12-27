@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "AEA7394P": {
       "productId": "AEA7394P",
@@ -3785,10 +3785,6 @@
           "label": "31 / 16 / light blue",
           "available": true
         },
-        "31 / 17 / light blue": {
-          "label": "31 / 17 / light blue",
-          "available": true
-        },
         "light blue / 90 / 100": {
           "label": "light blue / 90 / 100",
           "available": false
@@ -3823,10 +3819,6 @@
         },
         "47 / 12 / light pink": {
           "label": "47 / 12 / light pink",
-          "available": true
-        },
-        "47 / 16 / light pink": {
-          "label": "47 / 16 / light pink",
           "available": true
         },
         "47 / 17 / light pink": {
