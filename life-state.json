@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -663,7 +663,7 @@
         },
         "carnival dark navy l / l": {
           "label": "carnival dark navy L / L",
-          "available": true
+          "available": false
         },
         "troll black l / l": {
           "label": "troll black L / L",
