@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "HN0080": {
       "productId": "HN0080",
@@ -523,9 +523,9 @@
           "label": "navy / FREE",
           "available": false
         },
-        "gray / free": {
-          "label": "gray / FREE",
-          "available": false
+        "60 / 0 / gray": {
+          "label": "60 / 0 / gray",
+          "available": true
         },
         "black / free": {
           "label": "black / FREE",
