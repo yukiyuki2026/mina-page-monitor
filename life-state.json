@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -5824,27 +5824,10 @@
     },
     "PI0926": {
       "productId": "PI0926",
-      "productName": "anemonepiece, book cover",
+      "productName": "こちらの商品は掲載を終了いたしました。",
       "isSoldOut": true,
       "advanceAnnouncement": "",
-      "variations": {
-        "1": {
-          "label": "1",
-          "available": true
-        },
-        "beige free / free": {
-          "label": "beige FREE / FREE",
-          "available": false
-        },
-        "navy free / free": {
-          "label": "navy FREE / FREE",
-          "available": false
-        },
-        "選択肢4": {
-          "label": "選択肢4",
-          "available": false
-        }
-      },
+      "variations": {},
       "variationsInitialized": true
     }
   }
