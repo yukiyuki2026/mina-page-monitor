@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 50,
+  "detailCursor": 60,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -67,7 +67,7 @@
         },
         "brown free / free": {
           "label": "brown FREE / FREE",
-          "available": true
+          "available": false
         },
         "gray free / free": {
           "label": "gray FREE / FREE",
