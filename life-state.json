@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 70,
+  "detailCursor": 80,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -165,7 +165,7 @@
         },
         "run run run blue free / free": {
           "label": "run run run blue FREE / FREE",
-          "available": true
+          "available": false
         },
         "symphony white free / free": {
           "label": "symphony white FREE / FREE",
