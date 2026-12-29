@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 40,
+  "detailCursor": 50,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -3119,7 +3119,7 @@
         },
         "pink xxs xs s / xs": {
           "label": "pink XXS XS S / XS",
-          "available": true
+          "available": false
         },
         "pink xxs xs s / s": {
           "label": "pink XXS XS S / S",
