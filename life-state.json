@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 30,
+  "detailCursor": 40,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -1918,10 +1918,6 @@
           "label": "2",
           "available": true
         },
-        "3": {
-          "label": "3",
-          "available": true
-        },
         "navy xs s l / xs": {
           "label": "navy XS S L / XS",
           "available": false
@@ -1982,8 +1978,8 @@
           "label": "scarlet XS S L / L",
           "available": false
         },
-        "選択肢19": {
-          "label": "選択肢19",
+        "選択肢18": {
+          "label": "選択肢18",
           "available": false
         }
       },
