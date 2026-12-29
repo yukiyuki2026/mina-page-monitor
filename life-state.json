@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 90,
+  "detailCursor": 0,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -407,7 +407,7 @@
         },
         "lumiukko white s l / s": {
           "label": "lumiukko white S L / S",
-          "available": true
+          "available": false
         },
         "lumiukko white s l / l": {
           "label": "lumiukko white S L / L",
