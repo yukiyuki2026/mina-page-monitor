@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 80,
+  "detailCursor": 90,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -4571,10 +4571,6 @@
           "label": "2",
           "available": true
         },
-        "3": {
-          "label": "3",
-          "available": true
-        },
         "rain chukka blue free / free": {
           "label": "rain chukka blue FREE / FREE",
           "available": false
@@ -4635,8 +4631,8 @@
           "label": "anone-anone light blue FREE / FREE",
           "available": false
         },
-        "選択肢19": {
-          "label": "選択肢19",
+        "選択肢18": {
+          "label": "選択肢18",
           "available": false
         }
       },
