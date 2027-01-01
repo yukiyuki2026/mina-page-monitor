@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "detailCursor": 0,
+  "detailCursor": 10,
   "products": {
     "MG0065": {
       "productId": "MG0065",
@@ -4629,7 +4629,7 @@
     "TE0719_A": {
       "productId": "TE0719_A",
       "productName": "手拭",
-      "isSoldOut": false,
+      "isSoldOut": true,
       "advanceAnnouncement": "",
       "variations": {
         "1": {
